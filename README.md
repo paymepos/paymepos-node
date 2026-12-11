@@ -2,8 +2,6 @@
 
 The TypeScript SDK for the PayMe (paymepos.com) API: terminal payments, hosted checkout, payment links and webhooks, plus free test keys without an account.
 
-> Status: pre-1.0. Releases go out on the `next` dist-tag: `npm install @paymepos/node@next`.
-
 ## Prompt for your coding agent
 
 ```
@@ -13,7 +11,7 @@ Add PayMe payments to this app with @paymepos/node: run `npx @paymepos/node setu
 ## Install
 
 ```sh
-npm install @paymepos/node@next
+npm install @paymepos/node
 npx @paymepos/node setup --source <your-app>   # free test keys in .env, no account needed
 ```
 
