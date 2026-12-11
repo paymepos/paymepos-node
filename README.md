@@ -1,6 +1,6 @@
 # @paymepos/node
 
-The TypeScript SDK for the PayMe (paymepos.com) API: terminal payments, hosted checkout, payment links and webhooks, plus free test keys without an account.
+The official TypeScript SDK for the [PayMe POS](https://www.paymepos.com) API: terminal payments, hosted checkout, payment links and webhooks, plus free test keys without an account.
 
 ## Prompt for your coding agent
 
