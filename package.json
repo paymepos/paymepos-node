@@ -1,6 +1,6 @@
 {
   "name": "@paymepos/node",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "TypeScript SDK for the PayMe (paymepos.com) API: terminal payments, hosted checkout, payment links and webhooks.",
   "license": "MIT",
   "author": "PayMe POS (https://www.paymepos.com)",
