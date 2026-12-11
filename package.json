@@ -3,6 +3,7 @@
   "version": "1.0.1",
   "description": "TypeScript SDK for the PayMe (paymepos.com) API: terminal payments, hosted checkout, payment links and webhooks.",
   "license": "MIT",
+  "author": "PayMe POS (https://www.paymepos.com)",
   "type": "module",
   "keywords": [
     "paymepos",
@@ -17,7 +18,7 @@
     "type": "git",
     "url": "git+https://github.com/paymepos/paymepos-node.git"
   },
-  "homepage": "https://github.com/paymepos/paymepos-node#readme",
+  "homepage": "https://www.paymepos.com/docs",
   "bugs": {
     "url": "https://github.com/paymepos/paymepos-node/issues"
   },
