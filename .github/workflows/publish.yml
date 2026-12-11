@@ -30,4 +30,4 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm test
-      - run: npm publish --tag next
+      - run: npm publish
