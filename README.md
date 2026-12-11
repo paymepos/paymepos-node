@@ -15,7 +15,7 @@ npm install @paymepos/node
 npx @paymepos/node setup --source <your-app>   # free test keys in .env, no account needed
 ```
 
-`setup` writes `PAYME_TEST_POS_KEY`, `PAYME_TEST_ECOM_KEY`, `PAYME_TEST_STORE_UUID` and `PAYME_TERMINAL_UUID` to `.env` (keep it out of git) and prints a claim link that keeps the test client. Keys are never printed. Guide: [Get test keys](https://www.paymepos.com/docs/guides/quickstart.md#get-test-keys-without-an-account).
+`setup` writes `PAYME_TEST_POS_KEY`, `PAYME_TEST_ECOM_KEY`, `PAYME_TEST_STORE_UUID` and `PAYME_TERMINAL_UUID` to `.env` (keep it out of git) and prints a claim link that keeps the test client. Keys are never printed. Guide: [Get test keys](https://www.paymepos.com/docs/guides/quickstart#get-test-keys-without-an-account).
 
 ```sh
 npx @paymepos/node verify --recipe <slug>   # exit 0 when the integration status shows the recipe done
@@ -55,7 +55,7 @@ const payment = await startTerminalPayment(client, {
 const final = await waitForTerminalPayment(client, payment.uuid, { onChange: (p) => console.log(p.status) });
 ```
 
-Also: `getTerminalPayment`, `cancelTerminalPayment`, `findTerminalPaymentsByReference`, `listTerminals`. A start can answer `not_charged` with `final: true`: read `status`, not just the HTTP success. Following needs no webhook. Guide: [Point of sale payments](https://www.paymepos.com/docs/guides/point-of-sale-payments.md#start-a-payment). Full file: [`examples/terminal-payment.ts`](examples/terminal-payment.ts).
+Also: `getTerminalPayment`, `cancelTerminalPayment`, `findTerminalPaymentsByReference`, `listTerminals`. A start can answer `not_charged` with `final: true`: read `status`, not just the HTTP success. Following needs no webhook. Guide: [Point of sale payments](https://www.paymepos.com/docs/guides/point-of-sale-payments#start-a-payment). Full file: [`examples/terminal-payment.ts`](examples/terminal-payment.ts).
 
 ## Online checkout and payment links
 
@@ -73,7 +73,7 @@ const session = await createPaymentSession(ecomClient, {
 const { state } = await getPaymentSession(ecomClient, session.uuid); // pending | paid | expired | failed
 ```
 
-Also: `createPaymentLink`, `cancelPaymentLink`, `refundPayment`. Guides: [Checkout](https://www.paymepos.com/docs/guides/checkout.md#create-a-payment-session), [Payment links](https://www.paymepos.com/docs/guides/payment-links.md#create-a-link), [Refunds](https://www.paymepos.com/docs/guides/checkout.md#refunds). Full file: [`examples/checkout-session.ts`](examples/checkout-session.ts).
+Also: `createPaymentLink`, `cancelPaymentLink`, `refundPayment`. Guides: [Checkout](https://www.paymepos.com/docs/guides/checkout#create-a-payment-session), [Payment links](https://www.paymepos.com/docs/guides/payment-links#create-a-link), [Refunds](https://www.paymepos.com/docs/guides/checkout#refunds). Full file: [`examples/checkout-session.ts`](examples/checkout-session.ts).
 
 ## Webhooks
 
@@ -88,7 +88,7 @@ export async function POST(request: Request): Promise<Response> {
 }
 ```
 
-`verifyWebhook` throws on a bad signature or a stale timestamp. Narrow the returned `PaymeEvent` on `type` and ignore types you do not know. Manage subscriptions with `listWebhooks`, `createWebhook`, `rotateWebhookSecret` and `sendTestWebhook`. Guide: [Receiving webhooks](https://www.paymepos.com/docs/guides/webhooks.md#verify-the-signature).
+`verifyWebhook` throws on a bad signature or a stale timestamp. Narrow the returned `PaymeEvent` on `type` and ignore types you do not know. Manage subscriptions with `listWebhooks`, `createWebhook`, `rotateWebhookSecret` and `sendTestWebhook`. Guide: [Receiving webhooks](https://www.paymepos.com/docs/guides/webhooks#verify-the-signature).
 
 ## Test platform
 
@@ -101,7 +101,7 @@ const { recipes } = await getIntegrationStatus(client);
 const done = recipes.find((recipe) => recipe.slug === 'checkout')?.done;
 ```
 
-`createTestSandbox` creates a test client without an account. On the virtual terminal the last two digits of the amount pick the outcome: 00 approved, 05 declined, 10 not charged, 30 approved after 60 seconds. Guides: [Pay it without a browser](https://www.paymepos.com/docs/guides/checkout.md#pay-it-without-a-browser), [Build a recipe](https://www.paymepos.com/docs/guides/quickstart.md#build-a-recipe).
+`createTestSandbox` creates a test client without an account. On the virtual terminal the last two digits of the amount pick the outcome: 00 approved, 05 declined, 10 not charged, 30 approved after 60 seconds. Guides: [Pay it without a browser](https://www.paymepos.com/docs/guides/checkout#pay-it-without-a-browser), [Build a recipe](https://www.paymepos.com/docs/guides/quickstart#build-a-recipe).
 
 ## Runtimes
 
