@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "@paymepos/node": "../dist/src/index.js",
+    "openapi-fetch": "npm:openapi-fetch@0.17.0"
+  }
+}

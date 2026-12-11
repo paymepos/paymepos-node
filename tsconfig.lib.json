@@ -1,0 +1,10 @@
+{
+  "//": "The layering guard: src/ without Node types, so a node: import or a process global outside src/setup-node.ts fails typecheck.",
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": [],
+    "noEmit": true
+  },
+  "include": ["src"],
+  "exclude": ["src/setup-node.ts"]
+}

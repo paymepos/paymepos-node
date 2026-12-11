@@ -1,0 +1,2549 @@
+{
+  "accepting_user_not_found": {
+    "message": "The accepting user was not found"
+  },
+  "access_level_denied": {
+    "message": "The access level of the caller cannot use this route"
+  },
+  "access_level_mismatch": {
+    "message": "Access level mismatch"
+  },
+  "accessory_already_linked": {
+    "message": "accessory is already linked to this product"
+  },
+  "accessory_link_not_found": {
+    "message": "accessory link not found"
+  },
+  "accessory_product_not_found": {
+    "message": "accessory product not found"
+  },
+  "accessory_self_link": {
+    "message": "a product cannot be its own accessory"
+  },
+  "account_holder_id_required": {
+    "message": "Account holder ID is required"
+  },
+  "account_holder_not_created": {
+    "message": "The account holder could not be created"
+  },
+  "account_lookup_failed": {
+    "message": "The account could not be looked up"
+  },
+  "addon_changed": {
+    "message": "Add-ons changed in the meantime, please retry"
+  },
+  "addon_not_in_country": {
+    "message": "Add-on is not available in this country"
+  },
+  "addon_not_offered": {
+    "message": "Add-on is not offered to this client"
+  },
+  "addon_requires_online_store": {
+    "message": "An active online store is required"
+  },
+  "addon_requires_pos": {
+    "message": "Add-on requires the point of sale"
+  },
+  "amount_currency_mismatch": {
+    "message": "the amount is in another currency than the document or product it is written to"
+  },
+  "amount_out_of_bounds": {
+    "message": "amount must be between 0.50 and 50000"
+  },
+  "amount_rules_on_fixed": {
+    "message": "minAmount, maxAmount and suggestedAmounts are only allowed when amountType is open"
+  },
+  "amount_rules_out_of_range": {
+    "message": "amount rules must satisfy minAmount <= amount <= maxAmount"
+  },
+  "amount_scale_invalid": {
+    "message": "amount has more decimals than the currency allows"
+  },
+  "answer_failed": {
+    "message": "The answer could not be written"
+  },
+  "api_access_disabled": {
+    "message": "API access is disabled for the caller"
+  },
+  "api_access_not_enabled": {
+    "message": "API access is not enabled for this account"
+  },
+  "api_token_limit_reached": {
+    "message": "The client already holds 10 live keys of this role"
+  },
+  "api_token_not_found": {
+    "message": "The API token was not found"
+  },
+  "api_token_not_revoked": {
+    "message": "The API token could not be revoked"
+  },
+  "app_id_not_revoked": {
+    "message": "The app ID could not be revoked"
+  },
+  "apple_pay_not_configured": {
+    "message": "Apple Pay is not configured on this platform"
+  },
+  "article_not_found": {
+    "message": "article not found"
+  },
+  "article_number_taken": {
+    "message": "The article number is already used by another item"
+  },
+  "asperion_administration_locked": {
+    "message": "administrationId cannot change while bookings exist"
+  },
+  "asperion_booking_not_retryable": {
+    "message": "Asperion booking status cannot be retried"
+  },
+  "asperion_connection_expired": {
+    "message": "Asperion refresh token is no longer valid"
+  },
+  "asperion_not_connected": {
+    "message": "Asperion integration is not connected"
+  },
+  "asperion_retry_not_eligible": {
+    "message": "Invoice is not eligible for Asperion booking"
+  },
+  "asperion_retry_preflight_failed": {
+    "message": "The Asperion booking could not start; the integration settings or connection are not ready"
+  },
+  "asperion_retry_run_in_progress": {
+    "message": "An Asperion booking run is in progress, please retry shortly"
+  },
+  "asperion_sweep_locked": {
+    "message": "Asperion sweep already running"
+  },
+  "asperion_upstream_error": {
+    "message": "Asperion upstream error"
+  },
+  "assistant_answer_in_progress": {
+    "message": "Amy is still answering the previous question"
+  },
+  "assistant_burst_limit_reached": {
+    "message": "Too many questions in a minute"
+  },
+  "assistant_chat_limit_reached": {
+    "message": "The limit of chats was reached"
+  },
+  "assistant_chats_platform_only": {
+    "message": "Amy is not available"
+  },
+  "assistant_client_busy": {
+    "message": "Amy is answering too many questions of the client at once"
+  },
+  "assistant_client_daily_limit_reached": {
+    "message": "The daily limit of Amy messages of the client was reached"
+  },
+  "assistant_client_user_required": {
+    "message": "Assistants are only available to client users"
+  },
+  "assistant_daily_limit_reached": {
+    "message": "The daily limit of Amy messages was reached"
+  },
+  "assistant_lookup_budget_used": {
+    "message": "This answer may not make more lookups"
+  },
+  "assistant_no_permissions": {
+    "message": "The user holds no permissions an assistant may use in this client"
+  },
+  "assistant_not_client_member": {
+    "message": "The user is not a member of this client"
+  },
+  "assistant_operation_not_allowed": {
+    "message": "Amy may not use this operation"
+  },
+  "assistant_read_only_in_view_as_user": {
+    "message": "Amy is read-only while viewing as a user"
+  },
+  "assistant_token_read_only": {
+    "message": "Assistant tokens can only read"
+  },
+  "assistant_unavailable": {
+    "message": "Amy is not available"
+  },
+  "assistants_disabled": {
+    "message": "Assistants are switched off for this client"
+  },
+  "attachment_not_found": {
+    "message": "The attachment was not found"
+  },
+  "attachment_storage_unavailable": {
+    "message": "Attachment storage unavailable"
+  },
+  "audit_log_not_found": {
+    "message": "The audit log was not found"
+  },
+  "auth_method_not_allowed": {
+    "message": "This authentication method cannot be used on this route"
+  },
+  "auth_required": {
+    "message": "Authentication is required"
+  },
+  "balance_account_not_created": {
+    "message": "The balance account could not be created"
+  },
+  "balance_too_low": {
+    "message": "The balance is below the points to redeem"
+  },
+  "bancontact_off": {
+    "message": "Bancontact is off, so Bancontact Pay cannot be switched on"
+  },
+  "bancontact_pay_refused": {
+    "message": "PayMe refused the Bancontact Pay change"
+  },
+  "batch_not_found": {
+    "message": "payment request batch not found"
+  },
+  "batch_shape_invalid": {
+    "message": "excludedContactIds needs groupUuid and cannot be combined with contactIds"
+  },
+  "billing_entities_unavailable": {
+    "message": "The billing entities could not be listed"
+  },
+  "billing_entity_ambiguous": {
+    "message": "Multiple billing entities were found; billingEntityId must be specified"
+  },
+  "bucket_date_filter_invalid": {
+    "message": "filter[bucketDate] must be between,<start>,<end> with a supported granularity"
+  },
+  "business_day_rebuild_not_queued": {
+    "message": "Business day settings could not be saved: the reporting rebuild could not be queued"
+  },
+  "card_email_already_set": {
+    "message": "This card already has an e-mail address"
+  },
+  "card_not_found": {
+    "message": "Card not found"
+  },
+  "cashout_amount_out_of_range": {
+    "message": "The amount is outside the allowed range of the cashout"
+  },
+  "cashout_daily_cap_invalid": {
+    "message": "cashoutDailyCap must be a non-negative number"
+  },
+  "cashout_failed": {
+    "message": "The cashout could not be completed"
+  },
+  "cashout_in_flight": {
+    "message": "inFlight"
+  },
+  "cashout_not_eligible": {
+    "message": "The store is not eligible for a cashout"
+  },
+  "cashout_not_found": {
+    "message": "The cashout was not found"
+  },
+  "cashout_pending_balance_unavailable": {
+    "message": "The pending balance could not be read"
+  },
+  "category_already_on_menu": {
+    "message": "Resource already exists"
+  },
+  "category_count_mismatch": {
+    "message": "The declared product count does not match the products sent"
+  },
+  "category_deleted": {
+    "message": "Category has been deleted"
+  },
+  "category_has_products": {
+    "message": "The category still holds products and cannot be deleted"
+  },
+  "category_limit_reached": {
+    "message": "A client has reached the maximum number of categories"
+  },
+  "category_name_already_exists": {
+    "message": "A category with this name already exists on this menu. Choose another name."
+  },
+  "category_not_deleted": {
+    "message": "Resource could not be deleted"
+  },
+  "category_not_found": {
+    "message": "Category not found"
+  },
+  "category_not_restored": {
+    "message": "Resource could not be restored"
+  },
+  "category_not_updated": {
+    "message": "Resource could not be updated"
+  },
+  "category_price_not_whole_cents": {
+    "message": "A price of the category is not a whole number of cents"
+  },
+  "category_too_many_products": {
+    "message": "The category holds more products than a menu can hold"
+  },
+  "charge_in_use": {
+    "message": "Deposit or fee is still linked to products or variants"
+  },
+  "charge_kind_fixed": {
+    "message": "The kind of a deposit or fee cannot be changed"
+  },
+  "charge_not_found": {
+    "message": "The deposit or fee was not found"
+  },
+  "charge_not_restored": {
+    "message": "Resource could not be restored"
+  },
+  "charges_invalid": {
+    "message": "Every charge must be a live deposit or fee of this client and be listed once"
+  },
+  "chat_handed_off": {
+    "message": "This chat was handed to support"
+  },
+  "chat_handed_off_not_deletable": {
+    "message": "This chat was handed to support and cannot be deleted"
+  },
+  "chat_has_no_message": {
+    "message": "The chat has no message to hand to support"
+  },
+  "chat_message_limit_reached": {
+    "message": "This chat reached the limit of messages"
+  },
+  "chat_not_found": {
+    "message": "Chat not found"
+  },
+  "chat_not_retryable": {
+    "message": "The last message of the chat is not a question to answer again"
+  },
+  "checkout_page_in_use": {
+    "message": "checkout page is still used by active payment requests"
+  },
+  "checkout_page_not_found": {
+    "message": "checkout page not found"
+  },
+  "checkout_page_store_mismatch": {
+    "message": "checkout page belongs to another store"
+  },
+  "claim_already_used": {
+    "message": "This claim was already used"
+  },
+  "claim_link_invalid": {
+    "message": "This claim link is no longer valid. Ask for a new test sandbox or sign up without it."
+  },
+  "claim_not_found": {
+    "message": "Claim not found"
+  },
+  "claim_payment_pending": {
+    "message": "The payment of this claim is not in yet"
+  },
+  "client_already_exists": {
+    "message": "The client already exists"
+  },
+  "client_already_offboarding": {
+    "message": "This client is already offboarding"
+  },
+  "client_boarding_completed": {
+    "message": "This client has completed boarding, only a platform admin can offboard it"
+  },
+  "client_boarding_in_progress": {
+    "message": "Boarding is in progress for this client, try again shortly"
+  },
+  "client_closed_state_changed": {
+    "message": "The offboarding state of this client changed, try again"
+  },
+  "client_closing_accounts": {
+    "message": "This client is closing its accounts at Adyen and cannot be reactivated"
+  },
+  "client_context_required": {
+    "message": "This request needs a client session; a partner or platform session has no client"
+  },
+  "client_delete_access_not_ended": {
+    "message": "The client was deleted but its access could not be fully ended"
+  },
+  "client_deleted": {
+    "message": "This client is deleted and cannot be offboarded"
+  },
+  "client_freeze_access_not_ended": {
+    "message": "The client was frozen but its access could not be fully ended"
+  },
+  "client_freeze_blocked": {
+    "message": "The client is deleted or offboarding and cannot be frozen or unfrozen"
+  },
+  "client_frozen": {
+    "message": "This client is frozen, contact your partner to have it reactivated"
+  },
+  "client_has_no_legal_entity": {
+    "message": "This client has no legal entity, delete the client instead"
+  },
+  "client_has_no_stores": {
+    "message": "No stores"
+  },
+  "client_header_invalid": {
+    "message": "The client header is not valid"
+  },
+  "client_header_not_allowed": {
+    "message": "The client header is not allowed for the caller"
+  },
+  "client_inactive": {
+    "message": "Client is inactive and cannot start or continue boarding"
+  },
+  "client_is_blueprint_client": {
+    "message": "This client is the blueprint of test-platform clients and cannot be offboarded"
+  },
+  "client_is_liable_client": {
+    "message": "The client is the liable client of a partner"
+  },
+  "client_merchant_account_inactive": {
+    "message": "The merchant account of the client for the channel of this store is inactive"
+  },
+  "client_merchant_account_missing": {
+    "message": "The client has no merchant account for the channel of this store"
+  },
+  "client_name_already_exists": {
+    "message": "Another client of this partner already uses this name"
+  },
+  "client_not_active": {
+    "message": "Client is deleted, frozen or offboarding"
+  },
+  "client_not_deleted": {
+    "message": "The client could not be deleted"
+  },
+  "client_not_found": {
+    "message": "The client was not found"
+  },
+  "client_not_offboarding": {
+    "message": "This client is not offboarding"
+  },
+  "client_not_owned": {
+    "message": "Client does not belong to this partner"
+  },
+  "client_not_restored": {
+    "message": "The client could not be restored"
+  },
+  "client_not_updated": {
+    "message": "The client could not be updated"
+  },
+  "client_offboarding": {
+    "message": "This client is being offboarded and can no longer be accessed"
+  },
+  "client_offboarding_state_changed": {
+    "message": "The offboarding state of this client changed, try again"
+  },
+  "client_reactivation_in_progress": {
+    "message": "Reactivation of this client is already in progress"
+  },
+  "client_restore_blocked": {
+    "message": "The client cannot be restored in its current state"
+  },
+  "client_scope_required": {
+    "message": "Not allowed"
+  },
+  "client_stores_unavailable": {
+    "message": "The stores of the client could not be retrieved"
+  },
+  "client_uuid_required": {
+    "message": "clientUuid is required to allow access"
+  },
+  "client_website_not_saved": {
+    "message": "The website of the client could not be saved"
+  },
+  "clients_and_stores_read_required": {
+    "message": "Listing clients and stores needs the partner.clients.read and partner.stores.read permissions"
+  },
+  "company_lookup_rate_limited": {
+    "message": "The company lookup is rate limited, try again later"
+  },
+  "company_not_found": {
+    "message": "The company was not found"
+  },
+  "company_number_invalid": {
+    "message": "Company number format is not valid for this country"
+  },
+  "company_register_unavailable": {
+    "message": "The company register is not available"
+  },
+  "component_session_copy_refused": {
+    "message": "Embedded components are not available for a test-platform client"
+  },
+  "component_session_not_created": {
+    "message": "PayMe could not create the component session token"
+  },
+  "concurrent_duplicate_request": {
+    "message": "a concurrent duplicate of this request was rejected"
+  },
+  "connector_token_required": {
+    "message": "Catalog changes are only available through a chat connection"
+  },
+  "contact_already_exists": {
+    "message": "A contact with this email or phone number already exists"
+  },
+  "contact_duplicate": {
+    "message": "The contact already exists"
+  },
+  "contact_email_phone_conflict": {
+    "message": "The email address and the phone number belong to two different contacts"
+  },
+  "contact_not_deleted": {
+    "message": "The contact could not be deleted"
+  },
+  "contact_not_found": {
+    "message": "Contact not found"
+  },
+  "contact_not_in_group": {
+    "message": "one or more contacts are not members of the group"
+  },
+  "contact_not_restored": {
+    "message": "The contact could not be restored"
+  },
+  "contact_not_updated": {
+    "message": "The contact could not be updated"
+  },
+  "contact_owner_conflict": {
+    "message": "A contact may belong to at most one of clientId, partnerId or leadId"
+  },
+  "contact_owner_not_found": {
+    "message": "Referenced partner or client does not exist or is deleted"
+  },
+  "context_id_required": {
+    "message": "contextId is required with contextType"
+  },
+  "context_priced_by_platform": {
+    "message": "amount, description and storeUuid cannot be sent with contextType; the platform prices a context"
+  },
+  "conversation_not_assignable": {
+    "message": "Invalid data"
+  },
+  "conversation_not_found": {
+    "message": "The conversation was not found"
+  },
+  "currency_not_allowed": {
+    "message": "currency is not allowed; only EUR is accepted"
+  },
+  "customer_not_deleted": {
+    "message": "The customer could not be deleted"
+  },
+  "customer_not_found": {
+    "message": "customer not found"
+  },
+  "customer_not_restored": {
+    "message": "The customer could not be restored"
+  },
+  "customer_not_updated": {
+    "message": "The customer could not be updated"
+  },
+  "customer_vat_not_business": {
+    "message": "a VAT number is only allowed for a business customer"
+  },
+  "customer_vat_number_malformed": {
+    "message": "VAT number must be an EU country prefix (Greece is EL) followed by that country's digits"
+  },
+  "date_range_too_large": {
+    "message": "bucketDate range exceeds the cap for this granularity"
+  },
+  "deal_already_exists": {
+    "message": "The deal already exists"
+  },
+  "deal_bulk_change_not_allowed": {
+    "message": "Counterparty or contact changes cannot be applied across multiple deals"
+  },
+  "deal_contact_already_exists": {
+    "message": "Contact is already on this deal"
+  },
+  "deal_contact_not_eligible": {
+    "message": "Contact belongs to another client or partner than the deal"
+  },
+  "deal_contact_not_on_deal": {
+    "message": "Contact is not on this deal"
+  },
+  "deal_deleted": {
+    "message": "Deal is deleted"
+  },
+  "deal_lost_details_not_editable": {
+    "message": "Lost details can only be changed on a single Closed Lost deal"
+  },
+  "deal_multiple_primary_contacts": {
+    "message": "Only one contact can be the primary contact"
+  },
+  "deal_not_deleted": {
+    "message": "The deal could not be deleted"
+  },
+  "deal_not_found": {
+    "message": "Deal not found"
+  },
+  "deal_not_restored": {
+    "message": "The deal could not be restored"
+  },
+  "deal_not_updated": {
+    "message": "The deal could not be updated"
+  },
+  "deal_stage_change_not_allowed": {
+    "message": "Stage cannot be changed via PATCH; use POST /deals/:id/stage"
+  },
+  "deal_value_too_precise": {
+    "message": "The value has more decimals than its currency allows"
+  },
+  "default_pricing_not_on_merchant_account": {
+    "message": "The default pricing does not live on this merchant account for its channel"
+  },
+  "deposit_limit_reached": {
+    "message": "A client has reached the maximum number of deposits"
+  },
+  "deposit_tax_fixed": {
+    "message": "A deposit is booked outside VAT, so its tax rate must be 0 or left out"
+  },
+  "dispute_action_conflict": {
+    "message": "another action on this dispute is in progress or already done"
+  },
+  "dispute_action_in_flight": {
+    "message": "an attempt with this Idempotency-Key is still in progress, retry with the same key in a few seconds"
+  },
+  "dispute_action_not_stored": {
+    "message": "The action was accepted but PayMe could not store the result yet, retry with the same Idempotency-Key"
+  },
+  "dispute_defense_reason_not_satisfied": {
+    "message": "the defence reason is not available for this dispute or its required documents are missing"
+  },
+  "dispute_document_invalid": {
+    "message": "The file is not valid for this document type"
+  },
+  "dispute_document_not_found": {
+    "message": "document not found"
+  },
+  "dispute_document_not_stored": {
+    "message": "the file could not be stored"
+  },
+  "dispute_document_rejected": {
+    "message": "The dispute document was rejected"
+  },
+  "dispute_not_actionable": {
+    "message": "the dispute can no longer be changed: it is not open for action, past its deadline or has an action in progress"
+  },
+  "dispute_not_found": {
+    "message": "dispute not found"
+  },
+  "dispute_outcome_unknown": {
+    "message": "The disputes service did not answer clearly"
+  },
+  "dispute_request_rejected": {
+    "message": "The dispute request was rejected"
+  },
+  "dispute_service_unavailable": {
+    "message": "The disputes service is not available, nothing was submitted, retry later"
+  },
+  "draft_rate_limited": {
+    "message": "Too many suggested replies requested, try again in a minute"
+  },
+  "draft_unavailable": {
+    "message": "A suggested reply could not be written right now"
+  },
+  "earn_below_minimum": {
+    "message": "The amount earns no points: it is below the minimum of the programme"
+  },
+  "earn_reference_already_used": {
+    "message": "This reference was already used for an earn"
+  },
+  "ecom_business_line_not_created": {
+    "message": "The e-commerce business line could not be created"
+  },
+  "email_already_registered": {
+    "message": "An account already exists for this email"
+  },
+  "email_not_found": {
+    "message": "The email was not found"
+  },
+  "email_not_verified": {
+    "message": "Email address is not verified"
+  },
+  "email_unchanged": {
+    "message": "New email must be different from the current email"
+  },
+  "email_verification_invalid": {
+    "message": "Invalid token"
+  },
+  "encryption_key_not_set": {
+    "message": "The Terminal API encryption key of the store could not be set"
+  },
+  "encryption_key_store_not_boarded": {
+    "message": "Store is not boarded yet, so a Terminal API encryption key cannot be set"
+  },
+  "encryption_key_unavailable": {
+    "message": "The Terminal API encryption key of the store could not be retrieved"
+  },
+  "engagement_not_deleted": {
+    "message": "The engagement could not be deleted"
+  },
+  "engagement_not_found": {
+    "message": "Engagement not found"
+  },
+  "engagement_not_restored": {
+    "message": "The engagement could not be restored"
+  },
+  "engagement_not_updated": {
+    "message": "The engagement could not be updated"
+  },
+  "entity_not_active": {
+    "message": "Entity is deleted or inactive"
+  },
+  "entry_not_found": {
+    "message": "Entry not found"
+  },
+  "entry_not_reversible": {
+    "message": "This entry cannot be reversed this way"
+  },
+  "environment_mismatch": {
+    "message": "The credential belongs to another environment"
+  },
+  "expires_at_not_future": {
+    "message": "expiresAt must be in the future"
+  },
+  "expires_at_out_of_bounds": {
+    "message": "expiresAt must be between 1 hour and 60 days from now"
+  },
+  "export_date_range_too_large": {
+    "message": "export date range exceeds the 90-day window"
+  },
+  "export_row_limit_reached": {
+    "message": "export exceeds the 10000-row cap"
+  },
+  "feature_not_available": {
+    "message": "The feature is not available to your clients"
+  },
+  "feature_not_found": {
+    "message": "The feature was not found"
+  },
+  "fee_limit_reached": {
+    "message": "A client has reached the maximum number of fees"
+  },
+  "fee_tax_required": {
+    "message": "A fee needs a tax rate"
+  },
+  "file_not_provided": {
+    "message": "No file was provided"
+  },
+  "first_and_last_name_required": {
+    "message": "firstName and lastName are required for person-type referrers"
+  },
+  "gallery_image_limit_reached": {
+    "message": "Gallery image limit reached"
+  },
+  "gallery_order_invalid": {
+    "message": "Order must list exactly the gallery image identifiers"
+  },
+  "gateway_required": {
+    "message": "The request must come through the gateway"
+  },
+  "group_member_not_deleted": {
+    "message": "The group member could not be deleted"
+  },
+  "group_not_deleted": {
+    "message": "The group could not be deleted"
+  },
+  "group_not_found": {
+    "message": "group not found"
+  },
+  "group_not_updated": {
+    "message": "The group could not be updated"
+  },
+  "group_or_contact_not_found": {
+    "message": "Group or contact not found"
+  },
+  "guide_not_found": {
+    "message": "guide not found"
+  },
+  "handoff_daily_limit_reached": {
+    "message": "The daily limit of support threads was reached"
+  },
+  "handoff_support_access_required": {
+    "message": "Sending a chat to support needs access to Support"
+  },
+  "held_deliveries_choice_required": {
+    "message": "held deliveries exist: send heldDeliveries \"send\" or \"skip\" to re-enable"
+  },
+  "hosted_onboarding_url_not_created": {
+    "message": "The onboarding page link could not be created"
+  },
+  "idempotency_key_required": {
+    "message": "Idempotency-Key header is required for a WhatsApp reply"
+  },
+  "idempotency_key_reused": {
+    "message": "Idempotency-Key reused with different request parameters"
+  },
+  "image_dimensions_invalid": {
+    "message": "Image dimensions do not match the required size"
+  },
+  "image_file_type_invalid": {
+    "message": "Unsupported or invalid image file type"
+  },
+  "image_not_found": {
+    "message": "The image was not found"
+  },
+  "image_too_large": {
+    "message": "Image exceeds the maximum allowed size"
+  },
+  "impersonation_admin_inactive": {
+    "message": "Your platform account is no longer active"
+  },
+  "impersonation_not_active": {
+    "message": "This session is not impersonating a user"
+  },
+  "impersonation_self_not_allowed": {
+    "message": "You cannot impersonate yourself"
+  },
+  "impersonation_start_denied": {
+    "message": "Access denied"
+  },
+  "impersonation_target_no_client": {
+    "message": "Invalid client"
+  },
+  "impersonation_target_not_allowed": {
+    "message": "This user cannot be impersonated"
+  },
+  "impersonation_target_unavailable": {
+    "message": "This user has no accessible client or partner"
+  },
+  "import_count_mismatch": {
+    "message": "The declared product count does not match the products sent"
+  },
+  "import_price_not_whole_cents": {
+    "message": "A price of the import is not a whole number of cents"
+  },
+  "import_too_many_products": {
+    "message": "The import holds more products than a menu can hold"
+  },
+  "industry_code_locked": {
+    "message": "The industry code cannot change once boarding has created the payments business line"
+  },
+  "internal_error": {
+    "message": "An unexpected error occurred"
+  },
+  "internal_fields_not_accepted": {
+    "message": "The request carries a field that is not available to API keys"
+  },
+  "invalid_app": {
+    "message": "The app is not valid"
+  },
+  "invalid_app_secret": {
+    "message": "Invalid app secret"
+  },
+  "invalid_credentials": {
+    "message": "Invalid credentials"
+  },
+  "invalid_cursor": {
+    "message": "invalid cursor"
+  },
+  "invalid_docs_export_secret": {
+    "message": "Invalid docs export secret"
+  },
+  "invalid_request": {
+    "message": "The request is not valid"
+  },
+  "invalid_session": {
+    "message": "The session is not valid"
+  },
+  "invalid_signature": {
+    "message": "Invalid signature"
+  },
+  "invalid_sort_field": {
+    "message": "Invalid sort field"
+  },
+  "invalid_test_platform_export_secret": {
+    "message": "Invalid test platform export secret"
+  },
+  "invalid_token": {
+    "message": "The token is not valid"
+  },
+  "invite_already_exists": {
+    "message": "The invite already exists"
+  },
+  "invite_already_sent": {
+    "message": "Invite already sent"
+  },
+  "invite_already_used": {
+    "message": "Invite has already been used"
+  },
+  "invite_draft_not_read": {
+    "message": "The invite draft could not be read"
+  },
+  "invite_email_mismatch": {
+    "message": "Email does not match invite"
+  },
+  "invite_expired": {
+    "message": "Invite link has expired"
+  },
+  "invite_link_invalid": {
+    "message": "Invite link is invalid"
+  },
+  "invite_not_found": {
+    "message": "Invite not found"
+  },
+  "invite_not_pending": {
+    "message": "The invite is not pending"
+  },
+  "invite_not_updated": {
+    "message": "The invite could not be updated"
+  },
+  "invite_not_validated": {
+    "message": "The invite could not be validated"
+  },
+  "invite_rate_limit_reached": {
+    "message": "Too many invites created. Please try again later."
+  },
+  "invite_role_exceeds_inviter": {
+    "message": "Role grants permissions the inviter does not hold"
+  },
+  "invite_signature_invalid": {
+    "message": "Invalid invite signature"
+  },
+  "invoice_already_paid": {
+    "message": "invoice is already marked as paid"
+  },
+  "invoice_currency_locked": {
+    "message": "cannot change currency while lines exist"
+  },
+  "invoice_line_not_found": {
+    "message": "invoice line not found"
+  },
+  "invoice_lines_from_other_invoice": {
+    "message": "lineIds contain a line from a different invoice"
+  },
+  "invoice_not_draft": {
+    "message": "invoice is not in draft status"
+  },
+  "invoice_not_finalised": {
+    "message": "failed to finalise invoice after concurrent number-generation retries"
+  },
+  "invoice_not_found": {
+    "message": "invoice not found"
+  },
+  "invoice_not_payable": {
+    "message": "invoice is not a finalised invoice"
+  },
+  "invoice_number_not_generated": {
+    "message": "failed to generate unique invoice number"
+  },
+  "invoice_parent_not_creditable": {
+    "message": "parent invoice is not eligible for credit-note creation"
+  },
+  "invoice_profile_iban_invalid": {
+    "message": "The IBAN is not valid"
+  },
+  "invoice_profile_number_prefix_invalid": {
+    "message": "The invoice number prefix may hold up to 16 letters, digits, dots, slashes and dashes"
+  },
+  "invoice_profile_store_not_eligible": {
+    "message": "The payment store must be an active, provisioned ecom store of this client"
+  },
+  "invoice_profile_vat_number_invalid": {
+    "message": "The VAT number must be a Dutch VAT number such as NL123456789B01"
+  },
+  "invoice_type_mismatch": {
+    "message": "invoiceType does not match clientId presence"
+  },
+  "key_environment_mismatch": {
+    "message": "The key environment does not fit this deployment"
+  },
+  "lead_already_converted": {
+    "message": "Lead is already converted"
+  },
+  "lead_deal_not_linkable": {
+    "message": "A deal without a client or partner cannot be given one here; convert its lead instead"
+  },
+  "lead_has_active_deals": {
+    "message": "The lead cannot be deleted while active deals target it"
+  },
+  "lead_not_deleted": {
+    "message": "The lead could not be deleted"
+  },
+  "lead_not_found": {
+    "message": "Lead not found"
+  },
+  "lead_not_restored": {
+    "message": "The lead could not be restored"
+  },
+  "lead_not_updated": {
+    "message": "The lead could not be updated"
+  },
+  "lead_type_mismatch": {
+    "message": "The supplied id does not match the type the lead becomes"
+  },
+  "lead_write_permission_required": {
+    "message": "Permission denied"
+  },
+  "ledger_entry_invalid": {
+    "message": "Invalid ledger entry"
+  },
+  "ledger_member_erased": {
+    "message": "Member is erased"
+  },
+  "ledger_member_not_found": {
+    "message": "Member not found"
+  },
+  "legal_entity_not_created": {
+    "message": "The legal entity could not be created"
+  },
+  "legal_entity_not_retrieved": {
+    "message": "The legal entity could not be retrieved"
+  },
+  "live_cursor_invalid": {
+    "message": "cursor is malformed"
+  },
+  "location_reference_duplicate": {
+    "message": "Location references must be unique within the invite"
+  },
+  "loyalty_addon_off": {
+    "message": "The loyalty add-on is off"
+  },
+  "malformed_body": {
+    "message": "The request body is malformed"
+  },
+  "marketing_confirmation_resend_too_soon": {
+    "message": "The confirmation mail was sent a moment ago, try again later"
+  },
+  "media_storage_failed": {
+    "message": "Object storage operation failed"
+  },
+  "media_target_invalid": {
+    "message": "invalid data"
+  },
+  "media_target_not_found": {
+    "message": "The item the media belongs to was not found"
+  },
+  "member_email_already_exists": {
+    "message": "A member with this e-mail address already exists"
+  },
+  "member_enrol_conflict": {
+    "message": "Could not enrol, try again"
+  },
+  "member_erased_or_merged": {
+    "message": "The member is erased or merged"
+  },
+  "member_not_found": {
+    "message": "Member not found"
+  },
+  "menu_assignment_not_batchable": {
+    "message": "A menu can only be assigned to one store at a time"
+  },
+  "menu_assignment_not_permitted": {
+    "message": "Your account may not change which menu this terminal or store shows"
+  },
+  "menu_category_not_deleted": {
+    "message": "Resource could not be deleted"
+  },
+  "menu_category_not_found": {
+    "message": "The menu category was not found"
+  },
+  "menu_limit_reached": {
+    "message": "A client has reached the maximum number of menus"
+  },
+  "menu_name_already_exists": {
+    "message": "A menu with this name already exists. Choose another name."
+  },
+  "menu_not_deleted": {
+    "message": "Resource could not be deleted"
+  },
+  "menu_not_found": {
+    "message": "Menu not found"
+  },
+  "menu_not_restored": {
+    "message": "Resource could not be restored"
+  },
+  "menu_not_updated": {
+    "message": "Resource could not be updated"
+  },
+  "menu_or_category_not_found": {
+    "message": "Menu or category not found"
+  },
+  "menu_product_limit_reached": {
+    "message": "A menu has reached the maximum number of products"
+  },
+  "menu_switched_off": {
+    "message": "This menu is switched off, so the till would skip it. Switch the menu on first."
+  },
+  "merchant_account_code_taken": {
+    "message": "Another merchant account already uses this Adyen merchant account"
+  },
+  "merchant_account_default_inactive": {
+    "message": "An inactive merchant account cannot be the platform default"
+  },
+  "merchant_account_default_locked": {
+    "message": "The platform default cannot be deactivated or change channel, set another account as default first"
+  },
+  "merchant_account_default_taken": {
+    "message": "Another merchant account is already the platform default for this channel"
+  },
+  "merchant_account_locked": {
+    "message": "Adyen merchant account and channel cannot change once a store, terminal API key, partner, client or pricing uses this account"
+  },
+  "merchant_account_not_assignable": {
+    "message": "Merchant account not found, inactive or not an account of this channel"
+  },
+  "merchant_account_not_found": {
+    "message": "Merchant account not found"
+  },
+  "merge_link_not_found": {
+    "message": "Merge link not found"
+  },
+  "modifier_group_in_use": {
+    "message": "Modifier group is still used by products"
+  },
+  "modifier_group_limit_reached": {
+    "message": "A client has reached the maximum number of modifier groups"
+  },
+  "modifier_group_not_found": {
+    "message": "The modifier group was not found"
+  },
+  "modifier_group_not_restored": {
+    "message": "Resource could not be restored"
+  },
+  "modifier_groups_invalid": {
+    "message": "Every modifier group must be a live modifier group of this client and be listed once"
+  },
+  "modifier_groups_on_variant": {
+    "message": "Modifier groups attach to the product; its variants offer the same groups"
+  },
+  "modifier_in_use": {
+    "message": "Modifier is still part of a modifier group"
+  },
+  "modifier_limit_reached": {
+    "message": "A client has reached the maximum number of modifiers"
+  },
+  "modifier_not_found": {
+    "message": "The modifier was not found"
+  },
+  "modifier_not_restored": {
+    "message": "Resource could not be restored"
+  },
+  "modifiers_invalid": {
+    "message": "Every modifier must be a live modifier of this client and be listed once"
+  },
+  "modifiers_per_group_limit_reached": {
+    "message": "A modifier group has reached the maximum number of modifiers"
+  },
+  "module_already_exists": {
+    "message": "The module already exists"
+  },
+  "module_denied": {
+    "message": "The module is not enabled for the caller"
+  },
+  "module_not_created": {
+    "message": "The module could not be created"
+  },
+  "module_not_deleted": {
+    "message": "The module could not be deleted"
+  },
+  "module_not_found": {
+    "message": "The module was not found"
+  },
+  "money_path_confirmation_required": {
+    "message": "The queue is a money path and the action needs confirmMoneyPath: true"
+  },
+  "money_path_job_removal_refused": {
+    "message": "Jobs of a money-path queue cannot be removed; retry it or clean with confirmation instead"
+  },
+  "multiple_default_menus": {
+    "message": "Only one menu at a time can be marked as the default"
+  },
+  "news_confirmation_not_found": {
+    "message": "News confirmation not found"
+  },
+  "news_requires_email": {
+    "message": "News needs an e-mail address"
+  },
+  "no_replayable_assignments": {
+    "message": "No replayable assignments in the supplied uuids"
+  },
+  "no_valid_fields": {
+    "message": "No valid fields to update"
+  },
+  "not_eligible_for_boarding": {
+    "message": "Entity is not eligible for boarding"
+  },
+  "nothing_to_reverse": {
+    "message": "Nothing is left to reverse on this entry"
+  },
+  "notifications_folder_not_allowed": {
+    "message": "Not allowed"
+  },
+  "oauth_client_not_found": {
+    "message": "OAuth client not found"
+  },
+  "oauth_grant_not_found": {
+    "message": "Grant not found"
+  },
+  "oauth_request_not_found": {
+    "message": "Request not found or expired"
+  },
+  "offered_addons_invalid": {
+    "message": "Offered add-ons are invalid for this policy side"
+  },
+  "onboarding_in_progress": {
+    "message": "Onboarding is already in progress"
+  },
+  "onboarding_progress_not_saved": {
+    "message": "The boarding progress could not be saved"
+  },
+  "onboarding_status_not_checked": {
+    "message": "The onboarding status could not be checked"
+  },
+  "openapi_tag_not_found": {
+    "message": "A requested tag does not exist"
+  },
+  "order_already_cancelled": {
+    "message": "order has already been cancelled"
+  },
+  "order_already_invoiced": {
+    "message": "order has already been invoiced"
+  },
+  "order_already_paid": {
+    "message": "order has already been paid"
+  },
+  "order_already_placed": {
+    "message": "order has already been placed at Adyen"
+  },
+  "order_amount_too_large": {
+    "message": "order total is larger than a payment session can carry"
+  },
+  "order_expired": {
+    "message": "order is past the window in which it can be paid"
+  },
+  "order_invoice_not_paid": {
+    "message": "order invoice must be finalised and paid"
+  },
+  "order_lines_required": {
+    "message": "order requires at least one line"
+  },
+  "order_mixed_currency": {
+    "message": "order lines must share a single currency"
+  },
+  "order_no_terminal_lines": {
+    "message": "order has no terminal product lines"
+  },
+  "order_not_card_payable": {
+    "message": "order is not payable by card"
+  },
+  "order_not_found": {
+    "message": "order not found"
+  },
+  "order_not_updated": {
+    "message": "The order could not be updated"
+  },
+  "order_partner_not_found": {
+    "message": "stock order partner not found or has been deleted"
+  },
+  "order_placement_rejected": {
+    "message": "Adyen rejected the terminal order"
+  },
+  "order_product_no_cost_price": {
+    "message": "one or more products have no cost price and cannot be ordered"
+  },
+  "order_product_not_orderable": {
+    "message": "one or more products are unavailable for ordering"
+  },
+  "order_store_not_found": {
+    "message": "order store not found or has been deleted"
+  },
+  "own_api_key_required": {
+    "message": "Only an API key calling for itself can read its own details"
+  },
+  "owner_user_inactive": {
+    "message": "Owner user does not exist or is inactive"
+  },
+  "page_field_date_direction": {
+    "message": "a date field cannot be both futureOnly and pastOnly"
+  },
+  "page_field_date_invalid": {
+    "message": "a date field min and max must be real calendar dates (YYYY-MM-DD)"
+  },
+  "page_field_id_duplicate": {
+    "message": "custom field ids must be unique"
+  },
+  "page_field_id_reserved": {
+    "message": "custom field ids name and email are reserved for the built-in fields"
+  },
+  "page_field_options_duplicate": {
+    "message": "select options must be unique"
+  },
+  "page_field_range_invalid": {
+    "message": "a field minimum must not be greater than its maximum"
+  },
+  "page_redirect_url_required": {
+    "message": "redirectUrl is required when after.mode is redirect"
+  },
+  "partner_access_not_ended": {
+    "message": "The partner was updated but its access could not be fully ended"
+  },
+  "partner_already_exists": {
+    "message": "The partner already exists"
+  },
+  "partner_country_missing": {
+    "message": "the partner has no registered country"
+  },
+  "partner_delete_access_not_ended": {
+    "message": "The partner was deleted but its access could not be fully ended"
+  },
+  "partner_has_live_split_cut": {
+    "message": "A partner cut is still live on a split configuration owned by the partner"
+  },
+  "partner_invalid": {
+    "message": "Invalid partner"
+  },
+  "partner_not_active": {
+    "message": "Partner is deleted or inactive"
+  },
+  "partner_not_created": {
+    "message": "The partner could not be created"
+  },
+  "partner_not_deleted": {
+    "message": "The partner could not be deleted"
+  },
+  "partner_not_found": {
+    "message": "partner not found"
+  },
+  "partner_not_restored": {
+    "message": "The partner could not be restored"
+  },
+  "partner_not_updated": {
+    "message": "The partner could not be updated"
+  },
+  "partner_profile_not_completable": {
+    "message": "Invalid status transition"
+  },
+  "partner_scope_required": {
+    "message": "Not allowed"
+  },
+  "password_incorrect": {
+    "message": "Password is incorrect"
+  },
+  "password_not_changed": {
+    "message": "The password could not be changed"
+  },
+  "password_not_reset": {
+    "message": "The password could not be reset"
+  },
+  "payer_amount_on_fixed": {
+    "message": "this payment request has a fixed amount; no amount can be sent"
+  },
+  "payer_amount_out_of_range": {
+    "message": "amount is outside the range this payment request allows"
+  },
+  "payer_amount_refused": {
+    "message": "The stored amount rules refuse the charge"
+  },
+  "payer_amount_required": {
+    "message": "an amount is required to pay this payment request"
+  },
+  "payer_field_invalid": {
+    "message": "A field answer is not valid; the message starts with the field label"
+  },
+  "payer_field_required": {
+    "message": "A required field of the checkout page has no value; the message starts with the field label"
+  },
+  "payer_field_unknown": {
+    "message": "fields contains an id this page does not ask for"
+  },
+  "payer_fields_not_accepted": {
+    "message": "this payment request takes no fields"
+  },
+  "payer_fields_required": {
+    "message": "the checkout page of this payment link asks for required payer fields, so it cannot be paid without a person"
+  },
+  "payload_too_large": {
+    "message": "The request body is too large"
+  },
+  "payment_busy": {
+    "message": "the payment is busy, retry the refund"
+  },
+  "payment_earned_by_other_member": {
+    "message": "This payment already earned points for another member"
+  },
+  "payment_link_unavailable": {
+    "message": "payment link can no longer be paid"
+  },
+  "payment_method_already_requested": {
+    "message": "Payment method was already requested and is awaiting approval"
+  },
+  "payment_method_configuration_in_use": {
+    "message": "payment method configuration is referenced by one or more quotations and cannot be deleted"
+  },
+  "payment_method_configuration_inactive": {
+    "message": "payment method configuration is inactive or deleted"
+  },
+  "payment_method_configuration_locked": {
+    "message": "payment method configuration is locked; unlock before modifying lines"
+  },
+  "payment_method_configuration_name_already_exists": {
+    "message": "payment method configuration name already exists"
+  },
+  "payment_method_configuration_not_found": {
+    "message": "payment method configuration not found"
+  },
+  "payment_method_currency_not_supported": {
+    "message": "Payment method type does not support a currency this platform processes"
+  },
+  "payment_method_line_ids_mismatch": {
+    "message": "reorder payload contains line ids not belonging to the configuration"
+  },
+  "payment_method_line_not_found": {
+    "message": "payment method line not found"
+  },
+  "payment_method_logo_required": {
+    "message": "Upload a logo before requesting this payment method"
+  },
+  "payment_method_logo_unavailable": {
+    "message": "The logo could not be loaded, please try again later"
+  },
+  "payment_method_not_bcmc": {
+    "message": "Payment method is not Bancontact"
+  },
+  "payment_method_not_in_policy": {
+    "message": "Payment method type is not allowed by policy"
+  },
+  "payment_method_not_requested": {
+    "message": "The payment method could not be requested"
+  },
+  "payment_method_not_toggleable": {
+    "message": "Payment method setting is not toggleable"
+  },
+  "payment_method_not_updated": {
+    "message": "The payment method could not be updated"
+  },
+  "payment_method_siret_required": {
+    "message": "A SIRET number is required to request this payment method"
+  },
+  "payment_method_type_not_supported_for_store": {
+    "message": "Payment method type is not supported for this store's type"
+  },
+  "payment_methods_not_configured": {
+    "message": "The payment methods of the store could not be configured"
+  },
+  "payment_not_found": {
+    "message": "payment not found"
+  },
+  "payment_refunds_unavailable": {
+    "message": "The refunds of the payment could not be read"
+  },
+  "payment_request_batch_not_found": {
+    "message": "payment request batch not found"
+  },
+  "payment_request_cancelled": {
+    "message": "payment request is cancelled and cannot be updated"
+  },
+  "payment_request_mint_cap_reached": {
+    "message": "too many payment sessions were opened for this payment request, try again later"
+  },
+  "payment_request_not_found": {
+    "message": "payment request not found"
+  },
+  "payment_request_paid": {
+    "message": "payment link is paid and cannot be cancelled"
+  },
+  "payment_request_unavailable": {
+    "message": "payment request is unavailable: its store no longer accepts online payments"
+  },
+  "payment_service_unavailable": {
+    "message": "PayMe could not process the payment right now"
+  },
+  "payment_session_not_found": {
+    "message": "payment session not found"
+  },
+  "payments_business_line_not_created": {
+    "message": "The payments business line could not be created"
+  },
+  "payout_account_unavailable": {
+    "message": "The payout account could not be retrieved"
+  },
+  "payout_not_excludable": {
+    "message": "payout is valid or already excluded"
+  },
+  "payout_not_found": {
+    "message": "payout not found"
+  },
+  "permission_already_exists": {
+    "message": "The permission already exists"
+  },
+  "permission_denied": {
+    "message": "The caller lacks the permission for this route"
+  },
+  "permission_not_created": {
+    "message": "The permission could not be created"
+  },
+  "permission_not_deleted": {
+    "message": "The permission could not be deleted"
+  },
+  "permission_not_found": {
+    "message": "The permission was not found"
+  },
+  "personal_token_limit_reached": {
+    "message": "At most 10 active personal access tokens per client"
+  },
+  "personal_token_not_found": {
+    "message": "Personal access token not found"
+  },
+  "pick_rule_invalid": {
+    "message": "Pick rule is invalid: maxPicks must be at least 1, minPicks must not exceed maxPicks and freePicks must not exceed maxPicks"
+  },
+  "placement_store_tenant_deleted": {
+    "message": "store tenant (partner or client) has been deleted"
+  },
+  "platform_merchant_account_missing": {
+    "message": "There is no active platform default merchant account for the channel"
+  },
+  "platform_store_not_configured": {
+    "message": "the platform ecom store is not configured"
+  },
+  "policy_ceiling_denied": {
+    "message": "The request is above the limits of the caller's policy"
+  },
+  "policy_entry_unknown": {
+    "message": "The policy entry or option is unknown"
+  },
+  "policy_invariant_violated": {
+    "message": "The proposed policy value breaks a policy invariant"
+  },
+  "policy_not_found": {
+    "message": "Policy not found for scope"
+  },
+  "policy_registry_invalid": {
+    "message": "Policy registry is missing or invalid"
+  },
+  "policy_rollout_feature_unknown": {
+    "message": "Feature cannot be rolled out at this level"
+  },
+  "policy_rollout_not_found": {
+    "message": "Rollout not found"
+  },
+  "policy_rollout_nothing_to_retry": {
+    "message": "Nothing to retry for this rollout"
+  },
+  "policy_rollout_open": {
+    "message": "A rollout for this feature is still open"
+  },
+  "policy_scope_unknown": {
+    "message": "Referenced scope does not exist"
+  },
+  "policy_side_not_allowed": {
+    "message": "The policy side is not allowed for this entry"
+  },
+  "policy_value_not_in_catalogue": {
+    "message": "The policy value is not in the entry catalogue"
+  },
+  "policy_version_stale": {
+    "message": "The policy entry changed since the version that was sent"
+  },
+  "pos_app_version_already_exists": {
+    "message": "This version already exists for this build"
+  },
+  "pos_app_version_expiry_past": {
+    "message": "The expiry must lie in the future"
+  },
+  "pos_app_version_invalid": {
+    "message": "The version must be valid semver of at most 32 characters"
+  },
+  "pos_app_version_not_found": {
+    "message": "The POS app version was not found"
+  },
+  "price_change_needs_confirmation": {
+    "message": "A price change that is large enough needs the owner to confirm and the request to be repeated with a confirmation token"
+  },
+  "price_needs_confirmation": {
+    "message": "A price above the confirmation threshold needs the owner to confirm and the request to be repeated with a confirmation token"
+  },
+  "price_not_whole_cents": {
+    "message": "Price must be a whole number of cents"
+  },
+  "pricing_merchant_account_mismatch": {
+    "message": "The pricing lives on other merchant accounts than the one it is assigned to"
+  },
+  "pricing_not_global": {
+    "message": "Only a global pricing on the platform default merchant accounts can be used here"
+  },
+  "pricing_required": {
+    "message": "amount, description and storeUuid are required"
+  },
+  "product_has_variants": {
+    "message": "product has variants; it cannot become a variant itself"
+  },
+  "product_limit_reached": {
+    "message": "A client has reached the maximum number of products"
+  },
+  "product_not_accessory": {
+    "message": "product is not accessory-type"
+  },
+  "product_not_deleted": {
+    "message": "Resource could not be deleted"
+  },
+  "product_not_found": {
+    "message": "product not found"
+  },
+  "product_not_restored": {
+    "message": "Resource could not be restored"
+  },
+  "product_not_terminal": {
+    "message": "product is not terminal-type"
+  },
+  "product_not_updated": {
+    "message": "Resource could not be updated"
+  },
+  "product_parent_invalid": {
+    "message": "the parent must be a top-level terminal product"
+  },
+  "product_parent_not_found": {
+    "message": "parent product not found"
+  },
+  "product_partner_price_not_found": {
+    "message": "partner price override not found"
+  },
+  "product_price_currency_mismatch": {
+    "message": "the price is in another currency than the product; send currency to change it"
+  },
+  "product_price_set_per_variant": {
+    "message": "This product has variants, so its price is set per variant. Change the prices in the PayMe dashboard; renaming and switching it on or off still work here."
+  },
+  "product_type_has_accessory_links": {
+    "message": "product has accessory links; unlink them before changing its type"
+  },
+  "product_variant_not_terminal": {
+    "message": "a product with a parent or variants must be terminal-type"
+  },
+  "programme_go_live_incomplete": {
+    "message": "A programme needs a name and a minimum amount to go live"
+  },
+  "programme_not_found": {
+    "message": "Programme not found"
+  },
+  "programme_not_live": {
+    "message": "The programme is not live"
+  },
+  "programme_template_locked": {
+    "message": "The template cannot change once the programme has members"
+  },
+  "programme_transition_not_allowed": {
+    "message": "The programme status does not allow this change"
+  },
+  "public_api_denied": {
+    "message": "This route is not part of the public API"
+  },
+  "push_device_not_found": {
+    "message": "The push device was not found"
+  },
+  "queue_job_locked": {
+    "message": "The job is locked by a worker"
+  },
+  "queue_job_not_delayed": {
+    "message": "The job is not in delayed state"
+  },
+  "queue_job_not_failed": {
+    "message": "The job is not in failed state"
+  },
+  "queue_job_not_found": {
+    "message": "The job was not found in the queue"
+  },
+  "queue_job_scheduled": {
+    "message": "The job belongs to a job scheduler"
+  },
+  "queue_operation_still_running": {
+    "message": "The queue operation is still running; check the queue before trying again"
+  },
+  "queue_session_required": {
+    "message": "Changing a queue or retrying a job requires a session; bearer tokens cannot be attributed"
+  },
+  "queues_disabled": {
+    "message": "Queues are disabled in this environment"
+  },
+  "quotation_already_accepted": {
+    "message": "quotation already accepted"
+  },
+  "quotation_already_rejected": {
+    "message": "quotation already rejected"
+  },
+  "quotation_expired": {
+    "message": "quotation has expired"
+  },
+  "quotation_fees_invalid": {
+    "message": "fees are invalid"
+  },
+  "quotation_fees_not_draft": {
+    "message": "fees can only be changed while the quotation is in draft status"
+  },
+  "quotation_invalid_status_transition": {
+    "message": "invalid status transition"
+  },
+  "quotation_line_not_found": {
+    "message": "quotation line not found"
+  },
+  "quotation_line_text_field_not_editable": {
+    "message": "only description can be edited on a text line"
+  },
+  "quotation_lines_mismatch": {
+    "message": "lineIds do not match existing lines for this quotation"
+  },
+  "quotation_not_accepted": {
+    "message": "quotation is not in accepted status"
+  },
+  "quotation_not_draft": {
+    "message": "quotation is not in draft status"
+  },
+  "quotation_not_found": {
+    "message": "quotation not found"
+  },
+  "quotation_not_sent": {
+    "message": "quotation is not in sent status"
+  },
+  "quotation_number_already_exists": {
+    "message": "quotation number already exists"
+  },
+  "quotation_signature_invalid": {
+    "message": "The signature is not a valid image"
+  },
+  "quotation_signature_too_large": {
+    "message": "The signature image is too large"
+  },
+  "quotation_split_configuration_already_linked": {
+    "message": "quotation already has a linked split configuration"
+  },
+  "quotation_superseded": {
+    "message": "quotation has been superseded by a newer version"
+  },
+  "quotation_version_source_invalid": {
+    "message": "only rejected or cancelled quotations can be versioned"
+  },
+  "rate_limited": {
+    "message": "Too many requests"
+  },
+  "recipient_limit_reached": {
+    "message": "a batch can have at most 500 recipients"
+  },
+  "recipients_required": {
+    "message": "a batch needs at least one recipient"
+  },
+  "reconciliation_break_not_found": {
+    "message": "The reconciliation break was not found"
+  },
+  "redeem_disabled_for_terminal": {
+    "message": "Redeeming is switched off for this terminal"
+  },
+  "reference_in_use": {
+    "message": "The reference is already in use"
+  },
+  "referral_link_inactive": {
+    "message": "Referral link is no longer active"
+  },
+  "referrer_already_exists": {
+    "message": "The referrer already exists"
+  },
+  "referrer_and_partner_conflict": {
+    "message": "Cannot provide both referrerSlug and partnerUuid"
+  },
+  "referrer_invalid": {
+    "message": "Invalid referrer"
+  },
+  "referrer_not_created": {
+    "message": "The referrer could not be created"
+  },
+  "referrer_not_deleted": {
+    "message": "The referrer could not be deleted"
+  },
+  "referrer_not_found": {
+    "message": "The referrer was not found"
+  },
+  "referrer_not_restored": {
+    "message": "The referrer could not be restored"
+  },
+  "referrer_not_updated": {
+    "message": "The referrer could not be updated"
+  },
+  "referrer_required": {
+    "message": "A referrer is required for this request"
+  },
+  "referrer_slug_invalid": {
+    "message": "Slug is invalid or reserved"
+  },
+  "referrer_slug_taken": {
+    "message": "Slug is unavailable"
+  },
+  "refund_amount_above_refundable": {
+    "message": "the amount is above the refundable amount of this payment"
+  },
+  "refund_amount_currency_mismatch": {
+    "message": "the amount must be in the currency of the payment, in whole minor units"
+  },
+  "refund_channel_not_allowed": {
+    "message": "this API key cannot refund this payment"
+  },
+  "refund_in_flight": {
+    "message": "a refund is already in progress for this payment"
+  },
+  "refund_merchant_account_missing": {
+    "message": "merchant account is missing for this payment"
+  },
+  "refund_not_eligible": {
+    "message": "payment is not eligible for refund"
+  },
+  "refund_not_releasable": {
+    "message": "refund cannot be released: it is not pending, Adyen accepted it, or its resend is still scheduled"
+  },
+  "refund_rejected": {
+    "message": "PayMe rejected the refund request"
+  },
+  "reply_not_created": {
+    "message": "The reply could not be created"
+  },
+  "request_refused": {
+    "message": "The request was refused"
+  },
+  "reset_token_invalid": {
+    "message": "Reset link is invalid or has expired"
+  },
+  "resume_code_not_issued": {
+    "message": "The resume code could not be issued"
+  },
+  "resume_limit_not_checked": {
+    "message": "The resume code limit could not be checked"
+  },
+  "return_url_invalid": {
+    "message": "returnUrl must be an https URL"
+  },
+  "role_already_exists": {
+    "message": "The role already exists"
+  },
+  "role_exceeds_caller": {
+    "message": "Role grants permissions the caller does not hold"
+  },
+  "role_not_assignable": {
+    "message": "Role is not user assignable"
+  },
+  "role_not_created": {
+    "message": "The role could not be created"
+  },
+  "role_not_deletable": {
+    "message": "A system role cannot be deleted"
+  },
+  "role_not_deleted": {
+    "message": "The role could not be deleted"
+  },
+  "role_not_found": {
+    "message": "Role does not exist"
+  },
+  "role_not_grantable": {
+    "message": "Role is not grantable"
+  },
+  "role_not_valid_for_level": {
+    "message": "Role is not valid for the access level of the user"
+  },
+  "role_permission_not_added": {
+    "message": "The permission could not be added to the role"
+  },
+  "role_permission_not_removed": {
+    "message": "The permission could not be removed from the role"
+  },
+  "role_permissions_managed": {
+    "message": "The permissions of this role are set in code"
+  },
+  "role_prefix_mismatch": {
+    "message": "Role prefix mismatch"
+  },
+  "rollout_scope_invalid": {
+    "message": "The rollout scope is invalid"
+  },
+  "rollout_selection_too_large": {
+    "message": "A rollout can include at most 1000 clients"
+  },
+  "rollout_target_not_found": {
+    "message": "The rollout target was not found"
+  },
+  "route_not_found": {
+    "message": "The route was not found"
+  },
+  "sale_transaction_not_found": {
+    "message": "sale transaction not found"
+  },
+  "sales_invoice_already_credited": {
+    "message": "sales invoice is already credited"
+  },
+  "sales_invoice_already_paid": {
+    "message": "sales invoice is already paid"
+  },
+  "sales_invoice_customer_deleted": {
+    "message": "customer no longer exists"
+  },
+  "sales_invoice_draft_has_no_pdf": {
+    "message": "a draft sales invoice has no PDF"
+  },
+  "sales_invoice_draft_not_sendable": {
+    "message": "a draft sales invoice cannot be sent"
+  },
+  "sales_invoice_has_no_lines": {
+    "message": "sales invoice has no lines"
+  },
+  "sales_invoice_line_not_found": {
+    "message": "sales invoice line not found"
+  },
+  "sales_invoice_line_without_vat_rate": {
+    "message": "sales invoice has a line without a VAT rate"
+  },
+  "sales_invoice_lines_mismatch": {
+    "message": "lineIds do not match existing lines for this invoice"
+  },
+  "sales_invoice_not_creditable": {
+    "message": "only a finalised sales invoice can be credited"
+  },
+  "sales_invoice_not_draft": {
+    "message": "sales invoice is not in draft status"
+  },
+  "sales_invoice_not_found": {
+    "message": "sales invoice not found"
+  },
+  "sales_invoice_not_payable": {
+    "message": "only a finalised sales invoice can be marked paid"
+  },
+  "sales_invoice_paid_date_invalid": {
+    "message": "The paid date is not valid"
+  },
+  "sales_invoice_pdf_not_created": {
+    "message": "The invoice PDF could not be created"
+  },
+  "sales_invoice_profile_incomplete": {
+    "message": "The invoice profile is incomplete"
+  },
+  "sales_invoice_recipient_required": {
+    "message": "the customer has no email address, enter a recipient"
+  },
+  "service_unavailable": {
+    "message": "PayMe cannot take this request right now, try again later"
+  },
+  "session_already_paid": {
+    "message": "payment session has already been paid"
+  },
+  "session_expired": {
+    "message": "payment session has expired"
+  },
+  "session_not_found": {
+    "message": "Session not found"
+  },
+  "session_not_supported": {
+    "message": "this payment session cannot be paid by a test payment"
+  },
+  "shipping_contact_phone_invalid": {
+    "message": "shipping contact phone is invalid"
+  },
+  "shipping_location_not_saved": {
+    "message": "The shipping location could not be saved"
+  },
+  "shipping_location_rejected": {
+    "message": "Adyen rejected the shipping location"
+  },
+  "short_code_expired": {
+    "message": "Verification code has expired"
+  },
+  "short_code_invalid": {
+    "message": "Invalid token"
+  },
+  "short_code_limit_not_checked": {
+    "message": "The verification code limit could not be checked"
+  },
+  "short_code_locked": {
+    "message": "Too many incorrect attempts. Request a new code."
+  },
+  "signup_verification_invalid": {
+    "message": "Invalid token"
+  },
+  "sole_proprietor_owner_not_created": {
+    "message": "The owner of the sole proprietorship could not be created"
+  },
+  "split_configuration_already_exists": {
+    "message": "The split configuration already exists"
+  },
+  "split_configuration_ambiguous_rule": {
+    "message": "A requested rule matches more than one rule of this split configuration, so its cut cannot be set on its own"
+  },
+  "split_configuration_assigned": {
+    "message": "This split configuration is still assigned and cannot be deactivated; move the assignments with a rollout first"
+  },
+  "split_configuration_assignments_partner_not_owner": {
+    "message": "This split configuration is owned by another partner"
+  },
+  "split_configuration_assignments_partner_required": {
+    "message": "A global split configuration needs a partner to list its assignments"
+  },
+  "split_configuration_category_body_mismatch": {
+    "message": "The body does not match the category — local takes a methods list, the card categories take a commission"
+  },
+  "split_configuration_changed_since_preview": {
+    "message": "The split configuration changed since the preview, preview again"
+  },
+  "split_configuration_cut_owner_global": {
+    "message": "A partner additional commission cannot be set on a global split configuration — it has no owning partner"
+  },
+  "split_configuration_cut_owner_not_found": {
+    "message": "A partner additional commission requires an existing owning partner — the configuration has no catalog row or its partner no longer exists"
+  },
+  "split_configuration_default_immutable": {
+    "message": "The default split configuration is set by the platform and cannot be changed"
+  },
+  "split_configuration_default_missing": {
+    "message": "No default split configuration resolves for this partner — the platform has to assign one first"
+  },
+  "split_configuration_default_unmanaged": {
+    "message": "The default split configuration cannot be copied completely — it carries rules outside the five categories or lacks a category"
+  },
+  "split_configuration_ecom_account_missing": {
+    "message": "No ecom merchant account is available for this pricing: its owner has none and the platform has no ecom default"
+  },
+  "split_configuration_ecom_missing": {
+    "message": "This pricing has no ecom configuration yet — create it first"
+  },
+  "split_configuration_ecom_not_created": {
+    "message": "The ecom configuration of the pricing could not be created"
+  },
+  "split_configuration_ecom_not_synced": {
+    "message": "The change was saved on the POS configuration, but the ecom configuration could not be updated — use Resync ecom to retry"
+  },
+  "split_configuration_ecom_read_only": {
+    "message": "This is the ecom configuration of a pricing and is read-only — change the pricing through its POS configuration instead"
+  },
+  "split_configuration_in_use": {
+    "message": "This split configuration is still in use and cannot be deleted"
+  },
+  "split_configuration_inactive": {
+    "message": "This split configuration is inactive and cannot be changed"
+  },
+  "split_configuration_not_assignable": {
+    "message": "Split configuration not found or not assignable to this target"
+  },
+  "split_configuration_not_created": {
+    "message": "The split configuration could not be created"
+  },
+  "split_configuration_not_deleted": {
+    "message": "Adyen rejected the deletion of the split configuration"
+  },
+  "split_configuration_not_found": {
+    "message": "split configuration not found"
+  },
+  "split_configuration_not_saved": {
+    "message": "Split configuration was created but could not be saved — please try again"
+  },
+  "split_configuration_not_updated": {
+    "message": "Adyen rejected the update of the split configuration"
+  },
+  "split_configuration_orphaned": {
+    "message": "Split configuration was created but could neither be saved nor rolled back — it needs manual cleanup, do not retry"
+  },
+  "split_configuration_partner_balance_account_required": {
+    "message": "A partner additional commission requires the owning partner to have a balance account — none is derivable for this configuration"
+  },
+  "split_configuration_pos_missing": {
+    "message": "This pricing has no POS configuration and is read-only"
+  },
+  "split_configuration_rollout_not_found": {
+    "message": "Rollout not found"
+  },
+  "split_configuration_rollout_not_retryable": {
+    "message": "Only a partial rollout can be retried"
+  },
+  "split_configuration_rollout_only": {
+    "message": "The split configuration can no longer be changed here; use POST /entities/v1/platform/splitConfigurationRollouts"
+  },
+  "split_configuration_rule_not_created": {
+    "message": "Adyen rejected the creation of the rule"
+  },
+  "split_configuration_rule_not_deleted": {
+    "message": "Adyen rejected the deletion of the rule"
+  },
+  "split_configuration_rule_not_updated": {
+    "message": "Adyen rejected the update of the rule"
+  },
+  "split_configuration_split_logic_not_updated": {
+    "message": "Adyen rejected the update of the split logic"
+  },
+  "split_configuration_unavailable": {
+    "message": "The split configuration could not be retrieved"
+  },
+  "split_configuration_unknown_local_method": {
+    "message": "A local payment method is not part of this split configuration — methods cannot be added or removed"
+  },
+  "split_configuration_unknown_rule": {
+    "message": "A requested rule is not part of this category of the split configuration, or is named more than once"
+  },
+  "store_activation_failed": {
+    "message": "The store could not be activated"
+  },
+  "store_already_active": {
+    "message": "Already active"
+  },
+  "store_already_exists": {
+    "message": "The store already exists"
+  },
+  "store_changes_not_synced": {
+    "message": "Failed to sync changes"
+  },
+  "store_contact_details_missing": {
+    "message": "Store is missing contact details required for activation"
+  },
+  "store_country_locked": {
+    "message": "Country code cannot be changed after activation"
+  },
+  "store_country_missing": {
+    "message": "store country is missing"
+  },
+  "store_deleted": {
+    "message": "Store is deleted"
+  },
+  "store_limit_reached": {
+    "message": "Maximum number of stores reached"
+  },
+  "store_merchant_account_missing": {
+    "message": "store has no merchant account"
+  },
+  "store_merchant_account_not_pinned": {
+    "message": "The merchant account of the store could not be saved"
+  },
+  "store_no_merchant_account": {
+    "message": "store not found"
+  },
+  "store_not_activated": {
+    "message": "Store not activated"
+  },
+  "store_not_configured": {
+    "message": "Store is deleted or not configured"
+  },
+  "store_not_deactivated": {
+    "message": "Failed to deactivate store"
+  },
+  "store_not_deleted": {
+    "message": "The store could not be deleted"
+  },
+  "store_not_ecom": {
+    "message": "Store is not an e-commerce store"
+  },
+  "store_not_found": {
+    "message": "store not found"
+  },
+  "store_not_provisioned": {
+    "message": "store is not set up for payments yet"
+  },
+  "store_not_reactivated": {
+    "message": "Failed to re-activate store"
+  },
+  "store_not_restored": {
+    "message": "The store could not be restored"
+  },
+  "store_not_updated": {
+    "message": "The store could not be updated"
+  },
+  "store_payment_method_not_found": {
+    "message": "The payment method of the store was not found"
+  },
+  "store_pricing_not_resolved": {
+    "message": "The pricing of the store could not be resolved"
+  },
+  "store_setup_unfinished": {
+    "message": "Finish setting up your existing store before creating a new one"
+  },
+  "store_surcharge_not_read": {
+    "message": "The surcharge of the store could not be read"
+  },
+  "store_surcharge_not_updated": {
+    "message": "The surcharge of the store could not be updated"
+  },
+  "store_surcharge_unavailable": {
+    "message": "PayMe could not retrieve the surcharge of the store"
+  },
+  "suggested_amounts_invalid": {
+    "message": "suggestedAmounts must be unique and lie between minAmount and maxAmount"
+  },
+  "supplied_order_mismatch": {
+    "message": "Supplied order does not match the current rows"
+  },
+  "supplier_already_exists": {
+    "message": "supplier already exists"
+  },
+  "supplier_in_use": {
+    "message": "supplier is in use"
+  },
+  "supplier_inactive": {
+    "message": "supplier is not active"
+  },
+  "supplier_not_found": {
+    "message": "supplier not found"
+  },
+  "support_member_required": {
+    "message": "Support conversations need a signed-in user or a connector token that belongs to a member"
+  },
+  "support_message_daily_limit_reached": {
+    "message": "Daily limit for support messages reached"
+  },
+  "support_user_required": {
+    "message": "a signed-in user is required for support actions"
+  },
+  "surcharge_local_country_missing": {
+    "message": "Store and client have no country, so the local cards cannot be excluded"
+  },
+  "surcharge_no_rules": {
+    "message": "No surcharge rules can be generated: the store has no surchargeable card brand with a commission"
+  },
+  "surcharge_not_enabled_on_split_config": {
+    "message": "Turn on Surcharging in the split configuration first"
+  },
+  "surcharge_store_currency_not_supported": {
+    "message": "Surcharge needs a store in EUR"
+  },
+  "surcharge_store_not_boarded": {
+    "message": "Store is not boarded yet, so it has no surcharge"
+  },
+  "surcharge_store_not_found": {
+    "message": "store not found"
+  },
+  "surcharge_tier_passthrough": {
+    "message": "A split rule the tiered surcharge is priced from passes card fees on to the merchant; set it to absorb fees first"
+  },
+  "surcharging_needs_funding_source_rules": {
+    "message": "Surcharging needs separate debit and credit otherCards rules; recreate this split configuration first"
+  },
+  "switch_failed": {
+    "message": "The session switch could not be completed"
+  },
+  "switch_not_allowed": {
+    "message": "Access denied"
+  },
+  "tax_rate_inactive": {
+    "message": "tax rate is not active"
+  },
+  "tax_rate_not_found": {
+    "message": "tax rate not found"
+  },
+  "tenant_id_required": {
+    "message": "Tenant id is required for this access level"
+  },
+  "tenant_scope_required": {
+    "message": "the caller carries no tenant to scope this read to"
+  },
+  "terminal_already_exists": {
+    "message": "The terminal already exists"
+  },
+  "terminal_api_key_change_not_recorded": {
+    "message": "The terminal API key change was applied but could not be recorded. The list may show a stale state until a refresh"
+  },
+  "terminal_api_key_merchant_mismatch": {
+    "message": "This credential belongs to a merchant account the partner no longer uses"
+  },
+  "terminal_api_key_not_created": {
+    "message": "The terminal API key could not be created"
+  },
+  "terminal_api_key_not_found": {
+    "message": "Terminal API key not found"
+  },
+  "terminal_api_key_not_recorded": {
+    "message": "The terminal API key was created but could not be recorded. Its key is unrecoverable, do not retry and wait for a platform refresh"
+  },
+  "terminal_api_key_not_regenerated": {
+    "message": "The terminal API key could not be regenerated"
+  },
+  "terminal_api_key_not_updated": {
+    "message": "The terminal API key could not be updated"
+  },
+  "terminal_api_key_rotation_not_recorded": {
+    "message": "The terminal API key was regenerated but could not be recorded. The new key is lost and the previous key may stop working within 24 hours"
+  },
+  "terminal_api_key_unmanaged": {
+    "message": "This credential was not created by payme and cannot be changed here"
+  },
+  "terminal_api_keys_not_refreshed": {
+    "message": "The terminal API keys could not be refreshed from Adyen"
+  },
+  "terminal_assign_failed": {
+    "message": "The terminals could not be assigned"
+  },
+  "terminal_id_required": {
+    "message": "a stock order shipment needs full terminal ids (<Model>-<Serial>, at most 48 characters)"
+  },
+  "terminal_logo_model_invalid": {
+    "message": "invalid data"
+  },
+  "terminal_logo_not_eligible": {
+    "message": "Terminal is not eligible for a logo change"
+  },
+  "terminal_logo_not_set": {
+    "message": "PayMe could not change the terminal logo of the store"
+  },
+  "terminal_logo_store_not_boarded": {
+    "message": "Store is not boarded yet, so a terminal logo cannot be set"
+  },
+  "terminal_logo_sync_failed": {
+    "message": "The terminal logo could not be synced"
+  },
+  "terminal_logo_unavailable": {
+    "message": "PayMe could not retrieve the terminal logo of the store"
+  },
+  "terminal_menu_assignment_not_batchable": {
+    "message": "A menu can only be assigned to one terminal at a time"
+  },
+  "terminal_move_pending": {
+    "message": "The terminal already has a move to another destination in progress"
+  },
+  "terminal_not_deleted": {
+    "message": "The terminal could not be deleted"
+  },
+  "terminal_not_found": {
+    "message": "Terminal not found"
+  },
+  "terminal_not_restored": {
+    "message": "The terminal could not be restored"
+  },
+  "terminal_not_updated": {
+    "message": "The terminal could not be updated"
+  },
+  "terminal_or_store_not_found": {
+    "message": "Terminal or store not found"
+  },
+  "terminal_ordering_not_enabled": {
+    "message": "terminal ordering is not enabled for this partner"
+  },
+  "terminal_payment_uuid_not_accepted": {
+    "message": "payment not found: this is the uuid of a terminal payment, send its paymentUuid instead"
+  },
+  "terminal_product_unknown": {
+    "message": "One or more terminal product ids are unknown for this merchant"
+  },
+  "terminal_products_unavailable": {
+    "message": "The terminal products could not be listed"
+  },
+  "terminal_shape_filter_conflict": {
+    "message": "shape=terminal cannot be used with filter[paymentMethod] or filter[channel]"
+  },
+  "terms_pricing_unavailable": {
+    "message": "Pricing is temporarily unavailable"
+  },
+  "terms_version_mismatch": {
+    "message": "Terms version is no longer current"
+  },
+  "test_address_not_allowed": {
+    "message": "Test addresses can only be invited by a test partner"
+  },
+  "test_partner_client_limit": {
+    "message": "A test partner can have at most 3 clients from test invites"
+  },
+  "test_partner_sandbox_ceiling_reached": {
+    "message": "Too many unclaimed test partners are open right now. Try again later."
+  },
+  "test_partner_sandbox_claimed": {
+    "message": "This test partner was already claimed"
+  },
+  "test_partner_sandbox_expired": {
+    "message": "This test partner has expired. Create a new one with a new Idempotency-Key."
+  },
+  "test_partner_sandbox_in_progress": {
+    "message": "A request with this Idempotency-Key is already running. Retry shortly."
+  },
+  "test_partner_sandbox_limit_reached": {
+    "message": "Too many test partners created. Try again after the next UTC midnight."
+  },
+  "test_partner_sandbox_provisioning_failed": {
+    "message": "PayMe could not finish setting up the test partner. Retry with the same Idempotency-Key."
+  },
+  "test_partner_sandboxes_disabled": {
+    "message": "Test partner sign-up is not enabled"
+  },
+  "test_partner_test_addresses_only": {
+    "message": "An unclaimed test partner can only invite the test addresses verified@payme.test, rejected@payme.test and pending@payme.test"
+  },
+  "test_payment_limit_reached": {
+    "message": "the test payment limit for today is reached, try again after midnight UTC"
+  },
+  "test_payments_unavailable": {
+    "message": "test payments are only available on the test platform"
+  },
+  "test_platform_apps_not_available": {
+    "message": "The test platform apps list is only available on the test platform"
+  },
+  "test_platform_not_configured": {
+    "message": "The connection to the test platform is not configured on this deployment"
+  },
+  "test_platform_only": {
+    "message": "The integration status is only available on the test platform"
+  },
+  "test_platform_unreachable": {
+    "message": "The test platform could not be reached"
+  },
+  "test_sandbox_ceiling_reached": {
+    "message": "Too many unclaimed test sandboxes are open right now. Try again later."
+  },
+  "test_sandbox_claimed": {
+    "message": "This test sandbox was already claimed"
+  },
+  "test_sandbox_expired": {
+    "message": "This test sandbox has expired. Create a new one with a new Idempotency-Key."
+  },
+  "test_sandbox_in_progress": {
+    "message": "A request with this Idempotency-Key is already running. Retry shortly."
+  },
+  "test_sandbox_limit_reached": {
+    "message": "Too many test sandboxes created. Try again after the next UTC midnight."
+  },
+  "test_sandbox_provisioning_failed": {
+    "message": "PayMe could not finish setting up the test sandbox. Retry with the same Idempotency-Key."
+  },
+  "test_sandboxes_disabled": {
+    "message": "Test sandboxes are not enabled"
+  },
+  "test_signup_disabled": {
+    "message": "Test platform signup is not enabled"
+  },
+  "test_signup_expired": {
+    "message": "Your sign-up has expired. Sign up again to get a new code"
+  },
+  "test_signup_limit_reached": {
+    "message": "Too many test signups. Try again after the next UTC midnight."
+  },
+  "test_signup_provisioning_failed": {
+    "message": "PayMe could not finish setting up the test environment. Retry shortly."
+  },
+  "test_signup_verify_in_progress": {
+    "message": "A verification for this account is already running"
+  },
+  "timezone_invalid": {
+    "message": "Invalid timezone"
+  },
+  "timezone_not_supported": {
+    "message": "Timezone is not supported by the database"
+  },
+  "tipping_currency_mismatch": {
+    "message": "The tip currency differs from the currency of the store"
+  },
+  "tipping_precision_exceeded": {
+    "message": "Tip suggestions carry too many decimal places"
+  },
+  "token_scope_mismatch": {
+    "message": "Access level does not match the token scope"
+  },
+  "transfer_instrument_not_on_legal_entity": {
+    "message": "The transfer instrument does not belong to the legal entity of this client"
+  },
+  "transfer_not_found": {
+    "message": "transfer not found"
+  },
+  "transfer_not_resolvable": {
+    "message": "transfer is not in a resolvable status"
+  },
+  "unfinished_signup_exists": {
+    "message": "An unfinished sign-up already exists for this email"
+  },
+  "unsupported_granularity": {
+    "message": "The granularity is not supported"
+  },
+  "unsupported_media_type": {
+    "message": "The content type is not supported"
+  },
+  "user_already_verified": {
+    "message": "User already verified"
+  },
+  "user_membership_not_deleted": {
+    "message": "The user membership could not be deleted"
+  },
+  "user_not_created": {
+    "message": "Resource could not be added"
+  },
+  "user_not_deleted": {
+    "message": "The user could not be deleted"
+  },
+  "user_not_found": {
+    "message": "The user was not found"
+  },
+  "user_not_restored": {
+    "message": "The user could not be restored"
+  },
+  "user_not_tenant_member": {
+    "message": "User is not a member of this tenant"
+  },
+  "user_not_updated": {
+    "message": "The user could not be updated"
+  },
+  "user_role_not_added": {
+    "message": "The role could not be added to the user"
+  },
+  "user_role_not_deleted": {
+    "message": "The role could not be removed from the user"
+  },
+  "user_session_required": {
+    "message": "The action needs a user session; this caller has none"
+  },
+  "validation_failed": {
+    "message": "The request failed validation"
+  },
+  "variant_limit_reached": {
+    "message": "A product has reached the maximum number of variants"
+  },
+  "variant_not_found": {
+    "message": "The variant was not found"
+  },
+  "variant_not_restored": {
+    "message": "Resource could not be restored"
+  },
+  "vat_report_not_available": {
+    "message": "the VAT report is only available for Dutch clients"
+  },
+  "webhook_already_disabled": {
+    "message": "subscription is already disabled"
+  },
+  "webhook_client_filter_invalid": {
+    "message": "invalid data"
+  },
+  "webhook_delivery_is_test": {
+    "message": "test deliveries cannot be replayed; send a new test instead"
+  },
+  "webhook_delivery_not_failed": {
+    "message": "only failed or blocked deliveries can be replayed"
+  },
+  "webhook_delivery_not_found": {
+    "message": "delivery not found"
+  },
+  "webhook_invalid": {
+    "message": "The webhook data is invalid"
+  },
+  "webhook_limit_reached": {
+    "message": "subscription limit reached for this client"
+  },
+  "webhook_not_disabled": {
+    "message": "subscription is not disabled"
+  },
+  "webhook_not_found": {
+    "message": "subscription not found"
+  },
+  "webhook_paused": {
+    "message": "The webhook is paused; only its probe delivery can be replayed"
+  },
+  "webhook_re_enable_not_allowed": {
+    "message": "support cannot re-enable a subscription the client switched off or whose endpoint answered 410 Gone"
+  },
+  "webhook_target_url_blocked": {
+    "message": "the stored target URL still resolves to a blocked address"
+  },
+  "webhook_test_limit_reached": {
+    "message": "test delivery limit reached for this subscription; try again later"
+  },
+  "webhook_unavailable": {
+    "message": "subscription deleted or disabled"
+  },
+  "webhook_url_invalid": {
+    "message": "target url must be https and must not resolve to a private, loopback, link-local, or metadata address"
+  },
+  "website_required_for_ecom": {
+    "message": "The website cannot be removed while the client has an e-commerce store"
+  },
+  "whats_new_entry_already_exists": {
+    "message": "The what's new entry already exists"
+  },
+  "whats_new_entry_not_deleted": {
+    "message": "The what's new entry could not be deleted"
+  },
+  "whats_new_entry_not_found": {
+    "message": "The what's new entry was not found"
+  },
+  "whats_new_entry_not_updated": {
+    "message": "The what's new entry could not be updated"
+  },
+  "whats_new_notice_invalid": {
+    "message": "The notice window is incomplete or does not end after it starts"
+  },
+  "whatsapp_wallet_empty": {
+    "message": "The WhatsApp wallet is empty"
+  },
+  "whatsapp_window_closed": {
+    "message": "The 24-hour WhatsApp reply window has closed"
+  },
+  "wifi_store_not_boarded": {
+    "message": "Store is not boarded yet, so a wifi profile cannot be set"
+  },
+  "wifi_sync_failed": {
+    "message": "Failed to sync the wifi profile"
+  }
+}

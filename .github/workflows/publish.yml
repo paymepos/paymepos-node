@@ -1,0 +1,33 @@
+# Needs the package to exist on npm (first manual publish) and trusted publishing configured
+# for this repository and workflow on npmjs.com; until then this workflow cannot publish.
+name: Publish
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  id-token: write # npm trusted publishing (OIDC); no NODE_AUTH_TOKEN
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          registry-url: https://registry.npmjs.org
+      - name: Use npm 11.5.1 or newer (trusted publishing)
+        run: |
+          current=$(npm --version)
+          if [ "$(printf '%s\n' 11.5.1 "$current" | sort -V | head -n1)" != "11.5.1" ]; then
+            npm install -g npm@11.5.1
+          fi
+          npm --version
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: npm publish --tag next

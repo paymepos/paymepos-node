@@ -1,0 +1,67 @@
+{
+  "name": "@paymepos/node",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for the PayMe (paymepos.com) API: terminal payments, hosted checkout, payment links and webhooks.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "paymepos",
+    "payme",
+    "payments",
+    "terminal",
+    "checkout",
+    "webhooks",
+    "sdk"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paymepos/paymepos-node.git"
+  },
+  "homepage": "https://github.com/paymepos/paymepos-node#readme",
+  "bugs": {
+    "url": "https://github.com/paymepos/paymepos-node/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./setup": {
+      "types": "./dist/src/setup-node.d.ts",
+      "default": "./dist/src/setup-node.js"
+    }
+  },
+  "bin": {
+    "paymepos": "dist/bin/paymepos.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.lib.json && tsc -p tsconfig.json",
+    "typecheck:consumers": "tsc -p tsconfig.consumers.json",
+    "lint": "oxlint",
+    "test": "node --test --experimental-test-coverage --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 --test-coverage-include=\"src/**/*.ts\" --test-coverage-exclude=\"src/generated/**\" --test-coverage-exclude=\"test/**\" \"test/**/*.test.ts\"",
+    "spec:pull": "node --env-file-if-exists=.env scripts/spec-pull.ts",
+    "e2e": "node --env-file-if-exists=.env e2e/smoke.ts",
+    "e2e:deno": "deno run --no-prompt --no-lock --allow-net=api.paymepos.dev --allow-env=PAYME_TEST_POS_KEY,PAYME_TEST_ECOM_KEY,PAYME_TEST_STORE_UUID,PAYME_TERMINAL_UUID,PAYME_API_BASE_URL --config e2e/deno.json e2e/smoke.ts",
+    "e2e:bun": "bun run e2e/smoke.ts",
+    "e2e:worker": "node --env-file-if-exists=.env e2e/dev-vars.ts && npx -y wrangler@4.172.1 dev --config e2e/wrangler.toml --local --port 8787",
+    "test:e2e-probe": "node --test e2e/probe.test.ts"
+  },
+  "dependencies": {
+    "openapi-fetch": "0.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "openapi-typescript": "7.13.0",
+    "oxlint": "1.97.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,639 @@
+{
+	"openapi": "3.1.0",
+	"info": {
+		"title": "PayMe API",
+		"version": "v1",
+		"description": "The PayMe API lets you create online payment sessions, payment links and payment link batches for your clients, and read their state. Authenticate every request with an API key sent as a Bearer token."
+	},
+	"paths": {
+		"/ecom/v1/client/testPayments": {
+			"post": {
+				"operationId": "client.testPayments.create",
+				"summary": "Pay a payment session or payment link on the test platform",
+				"tags": [
+					"TestPayments"
+				],
+				"description": "Takes a checkout session or a payment link to paid or refused with no browser and no person. Only available on the test platform; the live platform answers 404. Name exactly one of paymentSessionUuid and paymentRequestUuid, plus the outcome. An open-amount payment link also takes amount. Answers 202 with the payment session; read the result with Find a payment session or from the payment.updated event. When PayMe could not make the test payment (502), repeating the same call is safe: it never pays a session twice.",
+				"requestBody": {
+					"required": true,
+					"content": {
+						"application/json": {
+							"schema": {
+								"type": "object",
+								"required": [
+									"outcome"
+								],
+								"additionalProperties": false,
+								"oneOf": [
+									{
+										"required": [
+											"paymentSessionUuid"
+										]
+									},
+									{
+										"required": [
+											"paymentRequestUuid"
+										]
+									}
+								],
+								"properties": {
+									"paymentSessionUuid": {
+										"type": "string",
+										"format": "uuid",
+										"description": "The payment session to pay. Name this or paymentRequestUuid, not both."
+									},
+									"paymentRequestUuid": {
+										"type": "string",
+										"format": "uuid",
+										"description": "The payment link to pay. Its pending session is reused, or a new one is opened. Name this or paymentSessionUuid, not both."
+									},
+									"outcome": {
+										"type": "string",
+										"enum": [
+											"authorised",
+											"refused"
+										],
+										"description": "authorised pays; refused is a declined payment."
+									},
+									"amount": {
+										"$ref": "#/components/schemas/Money",
+										"description": "Only for an open-amount payment link: a Money object in minor units, for example { \"amount\": 2500, \"currency\": \"EUR\" }.",
+										"examples": [
+											{
+												"amount": 2500,
+												"currency": "EUR"
+											}
+										]
+									}
+								}
+							},
+							"example": {
+								"paymentSessionUuid": "9b2e6f1a-3c4d-4e5f-8a7b-1c2d3e4f5a6b",
+								"outcome": "authorised"
+							}
+						}
+					}
+				},
+				"x-payme-errors": [
+					{
+						"status": 404,
+						"code": "20203",
+						"reason": "test_payments_unavailable",
+						"message": "test payments are only available on the test platform"
+					},
+					{
+						"status": 404,
+						"message": "payment session not found",
+						"code": "20201",
+						"reason": "session_not_found"
+					},
+					{
+						"status": 409,
+						"message": "this payment session cannot be paid by a test payment",
+						"code": "20201",
+						"reason": "session_not_supported"
+					},
+					{
+						"status": 409,
+						"message": "payment session has already been paid",
+						"code": "20201",
+						"reason": "session_already_paid"
+					},
+					{
+						"status": 409,
+						"message": "payment session has expired",
+						"code": "20201",
+						"reason": "session_expired"
+					},
+					{
+						"status": 409,
+						"message": "payment link can no longer be paid",
+						"code": "20201",
+						"reason": "payment_link_unavailable"
+					},
+					{
+						"status": 409,
+						"message": "the checkout page of this payment link asks for required payer fields, so it cannot be paid without a person",
+						"code": "20201",
+						"reason": "payer_fields_required"
+					},
+					{
+						"status": 404,
+						"message": "payment request not found",
+						"code": "20201",
+						"reason": "payment_request_not_found"
+					},
+					{
+						"status": 429,
+						"message": "too many payment sessions were opened for this payment request, try again later",
+						"code": "20201",
+						"reason": "payment_request_mint_cap_reached"
+					},
+					{
+						"status": 422,
+						"message": "this payment request has a fixed amount; no amount can be sent",
+						"code": "20201",
+						"reason": "payer_amount_on_fixed"
+					},
+					{
+						"status": 422,
+						"message": "an amount is required to pay this payment request",
+						"code": "20201",
+						"reason": "payer_amount_required"
+					},
+					{
+						"status": 422,
+						"message": "amount is outside the range this payment request allows",
+						"code": "20201",
+						"reason": "payer_amount_out_of_range"
+					},
+					{
+						"status": 400,
+						"message": "The stored amount rules refuse the charge",
+						"code": "20201",
+						"reason": "payer_amount_refused"
+					},
+					{
+						"status": 409,
+						"message": "payment request is unavailable: its store no longer accepts online payments",
+						"code": "20201",
+						"reason": "payment_request_unavailable"
+					},
+					{
+						"status": 404,
+						"message": "store not found",
+						"code": "20201",
+						"reason": "store_not_found"
+					},
+					{
+						"status": 409,
+						"message": "store is not set up for payments yet",
+						"code": "20201",
+						"reason": "store_not_provisioned"
+					},
+					{
+						"status": 409,
+						"message": "payment requests can only be created on an online (ecom) store",
+						"code": "20201",
+						"reason": "store_not_ecom"
+					},
+					{
+						"status": 500,
+						"message": "store not found",
+						"code": "20201",
+						"reason": "store_no_merchant_account"
+					},
+					{
+						"status": 502,
+						"message": "PayMe could not process the payment right now",
+						"code": "20201",
+						"reason": "payment_service_unavailable"
+					},
+					{
+						"status": 409,
+						"message": "a concurrent duplicate of this request was rejected",
+						"code": "20201",
+						"reason": "concurrent_duplicate_request"
+					},
+					{
+						"status": 429,
+						"message": "the test payment limit for today is reached, try again after midnight UTC",
+						"code": "20201",
+						"reason": "test_payment_limit_reached"
+					},
+					{
+						"status": 503,
+						"message": "PayMe cannot take this request right now, try again later",
+						"code": "20201",
+						"reason": "service_unavailable"
+					},
+					{
+						"status": 422,
+						"code": "40101",
+						"reason": "validation_failed",
+						"message": "The request failed validation: name exactly one target and an outcome; errors[] names each field."
+					},
+					{
+						"status": 500,
+						"code": "20200",
+						"reason": "internal_error",
+						"message": "The test payment could not be made"
+					}
+				],
+				"x-payme-permission": "client.paymentSessions.write",
+				"responses": {
+					"202": {
+						"description": "The test payment was accepted; the payment session in its current state.",
+						"content": {
+							"application/json": {
+								"schema": {
+									"description": "The test payment was accepted; the payment session in its current state.",
+									"type": "object",
+									"additionalProperties": false,
+									"properties": {
+										"data": {
+											"$ref": "#/components/schemas/PaymentSession"
+										}
+									}
+								},
+								"example": {
+									"data": {
+										"uuid": "3f8a1c52-7d4e-4b9a-9c1d-5e2a7b6f0d13",
+										"state": "pending",
+										"amount": {
+											"amount": 1250,
+											"currency": "EUR"
+										},
+										"currency": "EUR",
+										"description": "Order 10234",
+										"reference": "ORDER-10234",
+										"storeUuid": "9b2e6f1a-3c4d-4e5f-8a7b-1c2d3e4f5a6b",
+										"storeName": "Web shop",
+										"shopperEmail": "shopper@example.com",
+										"returnUrl": "https://shop.example.com/checkout/return",
+										"paymentUrl": "https://ecom.paymepos.dev/3f8a1c52-7d4e-4b9a-9c1d-5e2a7b6f0d13",
+										"expiresAt": "2026-10-25T14:30:00.000Z",
+										"paymentAt": null,
+										"pspReference": null,
+										"paymentUuid": null,
+										"createdAt": "2026-10-25T13:30:00.000Z",
+										"updatedAt": null
+									}
+								}
+							}
+						}
+					},
+					"400": {
+						"description": "20201 (payer_amount_refused): The stored amount rules refuse the charge",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						}
+					},
+					"401": {
+						"description": "Missing or invalid API key.",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						}
+					},
+					"403": {
+						"description": "The API key lacks the permission this operation needs.",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						}
+					},
+					"404": {
+						"description": "20203 (test_payments_unavailable): test payments are only available on the test platform | 20201 (session_not_found): payment session not found | 20201 (payment_request_not_found): payment request not found | 20201 (store_not_found): store not found",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						}
+					},
+					"409": {
+						"description": "20201 (session_not_supported): this payment session cannot be paid by a test payment | 20201 (session_already_paid): payment session has already been paid | 20201 (session_expired): payment session has expired | 20201 (payment_link_unavailable): payment link can no longer be paid | 20201 (payer_fields_required): the checkout page of this payment link asks for required payer fields, so it cannot be paid without a person | 20201 (payment_request_unavailable): payment request is unavailable: its store no longer accepts online payments | 20201 (store_not_provisioned): store is not set up for payments yet | 20201 (store_not_ecom): payment requests can only be created on an online (ecom) store | 20201 (concurrent_duplicate_request): a concurrent duplicate of this request was rejected",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						}
+					},
+					"422": {
+						"description": "20201 (payer_amount_on_fixed): this payment request has a fixed amount; no amount can be sent | 20201 (payer_amount_required): an amount is required to pay this payment request | 20201 (payer_amount_out_of_range): amount is outside the range this payment request allows | 40101 (validation_failed): The request failed validation: name exactly one target and an outcome; errors[] names each field.",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						}
+					},
+					"429": {
+						"description": "20201 (payment_request_mint_cap_reached): too many payment sessions were opened for this payment request, try again later | 20201 (test_payment_limit_reached): the test payment limit for today is reached, try again after midnight UTC",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						},
+						"headers": {
+							"Retry-After": {
+								"description": "Seconds to wait before retrying.",
+								"schema": {
+									"type": "integer"
+								}
+							}
+						}
+					},
+					"500": {
+						"description": "20201 (store_no_merchant_account): store not found | 20200 (internal_error): The test payment could not be made",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						}
+					},
+					"502": {
+						"description": "20201 (payment_service_unavailable): PayMe could not process the payment right now",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						}
+					},
+					"503": {
+						"description": "20201 (service_unavailable): PayMe cannot take this request right now, try again later",
+						"content": {
+							"application/problem+json": {
+								"schema": {
+									"$ref": "#/components/schemas/Problem"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"servers": [
+		{
+			"url": "https://api.paymepos.com"
+		}
+	],
+	"tags": [
+		{
+			"name": "TestPayments",
+			"description": "Test platform only: pay a payment session or payment link with no browser and no person."
+		}
+	],
+	"components": {
+		"securitySchemes": {
+			"bearerAuth": {
+				"type": "http",
+				"scheme": "bearer",
+				"description": "An API key from the PayMe dashboard, sent as Authorization: Bearer <key>."
+			}
+		},
+		"schemas": {
+			"ListMeta": {
+				"description": "Pagination of a list.",
+				"type": "object",
+				"properties": {
+					"total": {
+						"type": "integer"
+					},
+					"limit": {
+						"type": "integer"
+					},
+					"offset": {
+						"type": "integer"
+					}
+				},
+				"required": [
+					"total",
+					"limit",
+					"offset"
+				]
+			},
+			"Money": {
+				"description": "An amount of money in integer minor units, for example { \"amount\": 2500, \"currency\": \"EUR\" } is 25.00 euro. scale is present only on 4-decimal amounts.",
+				"type": "object",
+				"properties": {
+					"amount": {
+						"type": "integer"
+					},
+					"currency": {
+						"type": "string",
+						"pattern": "^[A-Z]{3}$"
+					},
+					"scale": {
+						"type": "integer",
+						"enum": [
+							4
+						]
+					}
+				},
+				"required": [
+					"amount",
+					"currency"
+				],
+				"additionalProperties": false
+			},
+			"PaymentSession": {
+				"type": "object",
+				"description": "A payment session: one hosted checkout for one payment. Every field is always present; a value that does not apply yet is null.",
+				"required": [
+					"uuid",
+					"state",
+					"amount",
+					"currency",
+					"description",
+					"reference",
+					"storeUuid",
+					"storeName",
+					"shopperEmail",
+					"returnUrl",
+					"paymentUrl",
+					"expiresAt",
+					"paymentAt",
+					"pspReference",
+					"paymentUuid",
+					"createdAt",
+					"updatedAt"
+				],
+				"additionalProperties": false,
+				"properties": {
+					"uuid": {
+						"type": "string",
+						"format": "uuid",
+						"description": "Session id; use it to find the session.",
+						"example": "3f8a1c52-7d4e-4b9a-9c1d-5e2a7b6f0d13"
+					},
+					"state": {
+						"type": "string",
+						"enum": [
+							"pending",
+							"paid",
+							"expired",
+							"failed"
+						],
+						"description": "Overall outcome. pending: waiting for the payer. paid: the payment succeeded. failed: the payment attempt failed. expired: no payment arrived before expiresAt.",
+						"example": "pending"
+					},
+					"amount": {
+						"$ref": "#/components/schemas/Money",
+						"description": "Amount."
+					},
+					"currency": {
+						"type": "string",
+						"description": "ISO 4217 currency code.",
+						"example": "EUR"
+					},
+					"description": {
+						"type": "string",
+						"description": "What the payer is paying for.",
+						"example": "Order 10234"
+					},
+					"reference": {
+						"type": [
+							"null",
+							"string"
+						],
+						"description": "Your own reference for this payment, as you sent it.",
+						"example": "ORDER-10234"
+					},
+					"storeUuid": {
+						"type": "string",
+						"format": "uuid",
+						"description": "The store the payment is collected for.",
+						"example": "9b2e6f1a-3c4d-4e5f-8a7b-1c2d3e4f5a6b"
+					},
+					"storeName": {
+						"type": [
+							"null",
+							"string"
+						],
+						"description": "Name of that store.",
+						"example": "Web shop"
+					},
+					"shopperEmail": {
+						"type": [
+							"null",
+							"string"
+						],
+						"description": "The payer's email address, when you sent one.",
+						"example": "shopper@example.com"
+					},
+					"returnUrl": {
+						"type": "string",
+						"description": "Where the payer returns to on your site after paying.",
+						"example": "https://shop.example.com/checkout/return"
+					},
+					"paymentUrl": {
+						"type": "string",
+						"description": "Hosted checkout page to send the payer to.",
+						"example": "https://ecom.paymepos.dev/3f8a1c52-7d4e-4b9a-9c1d-5e2a7b6f0d13"
+					},
+					"expiresAt": {
+						"type": "string",
+						"format": "date-time",
+						"description": "When the session stops accepting payment (UTC).",
+						"example": "2026-10-25T14:30:00.000Z"
+					},
+					"paymentAt": {
+						"type": [
+							"null",
+							"string"
+						],
+						"format": "date-time",
+						"description": "When the payment was made (UTC); null until a payment attempt exists."
+					},
+					"pspReference": {
+						"type": [
+							"null",
+							"string"
+						],
+						"description": "PayMe's reference for the payment; null until a payment attempt exists."
+					},
+					"paymentUuid": {
+						"type": [
+							"null",
+							"string"
+						],
+						"format": "uuid",
+						"description": "Id of the payment this session produced; null until a payment attempt exists."
+					},
+					"createdAt": {
+						"type": "string",
+						"format": "date-time",
+						"description": "When the session was created (UTC).",
+						"example": "2026-10-25T13:30:00.000Z"
+					},
+					"updatedAt": {
+						"type": [
+							"null",
+							"string"
+						],
+						"format": "date-time",
+						"description": "When the session was last changed (UTC); null if it never changed."
+					}
+				}
+			},
+			"Problem": {
+				"description": "Problem body of a failure. Branch on code; quote requestId when contacting support.",
+				"type": "object",
+				"properties": {
+					"type": {
+						"type": "string"
+					},
+					"title": {
+						"type": "string"
+					},
+					"status": {
+						"type": "integer"
+					},
+					"detail": {
+						"type": "string"
+					},
+					"code": {
+						"type": "string"
+					},
+					"reason": {
+						"type": "string",
+						"pattern": "^[a-z][a-z0-9_]{1,62}$"
+					},
+					"requestId": {
+						"type": "string"
+					},
+					"errors": {
+						"type": "array",
+						"items": {
+							"type": "object",
+							"properties": {
+								"field": {
+									"type": "string"
+								},
+								"message": {
+									"type": "string"
+								}
+							},
+							"required": [
+								"field",
+								"message"
+							]
+						}
+					}
+				},
+				"required": [
+					"type",
+					"title",
+					"status",
+					"detail",
+					"code",
+					"reason",
+					"requestId"
+				]
+			}
+		}
+	}
+}

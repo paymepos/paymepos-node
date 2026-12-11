@@ -1,0 +1,9 @@
+{
+  "//": "e2e/ and examples/ import @paymepos/node by name, so they type-check against the built package: run after npm run build.",
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "noEmit": true
+  },
+  "include": ["e2e", "examples"]
+}
