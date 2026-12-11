@@ -1,5 +1,4 @@
-# Needs the package to exist on npm (first manual publish) and trusted publishing configured
-# for this repository and workflow on npmjs.com; until then this workflow cannot publish.
+# Publishes a v* tag to npm through trusted publishing (OIDC), configured for this workflow on npmjs.com.
 name: Publish
 
 on:
